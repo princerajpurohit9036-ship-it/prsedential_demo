@@ -1,0 +1,361 @@
+{
+  "_comment": "বাংলা (bn) home-page chrome patches — DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
+  "patches": [
+    [
+      ">Skip to main content</a>",
+      ">মূল কনটেন্টে যান</a>"
+    ],
+    [
+      ">Get in touch ›</a>",
+      ">যোগাযোগ ›</a>"
+    ],
+    [
+      ">Get in touch</a>",
+      ">যোগাযোগ</a>"
+    ],
+    [
+      ">Read latest research<",
+      ">সর্বশেষ গবেষণা পড়ুন<"
+    ],
+    [
+      ">Latest<",
+      ">সর্বশেষ<"
+    ],
+    [
+      ">Read more<",
+      ">আরও পড়ুন<"
+    ],
+    [
+      "<h2 class=ap-foot-title>Writing</h2>",
+      "<h2 class=ap-foot-title>লেখা</h2>"
+    ],
+    [
+      "<h2 class=ap-foot-title>Work</h2>",
+      "<h2 class=ap-foot-title>কাজ</h2>"
+    ],
+    [
+      "<h2 class=ap-foot-title>Reach</h2>",
+      "<h2 class=ap-foot-title>যোগাযোগ</h2>"
+    ],
+    [
+      "<a href=/about/index\\.html>About</a>",
+      "<a href=/bn/amader-shomporke/index.html>পরিচিতি</a>"
+    ],
+    [
+      "<a href=/papers/index\\.html>Papers</a>",
+      "<a href=/bn/prokashana/index.html>প্রকাশনা</a>"
+    ],
+    [
+      "<a href=/projects/index\\.html>Projects</a>",
+      "<a href=/bn/prokolpo/index.html>প্রকল্প</a>"
+    ],
+    [
+      "<a href=/playlists/index\\.html>Playlists</a>",
+      "<a href=/bn/playlist/index.html>প্লেলিস্ট</a>"
+    ],
+    [
+      "<a href=/contact/index\\.html>Contact</a>",
+      "<a href=/bn/jogajog/index.html>যোগাযোগ</a>"
+    ],
+    [
+      "<a href=/tags/index\\.html>Tags</a>",
+      "<a href=/bn/tag/index.html>ট্যাগ</a>"
+    ],
+    [
+      "<a href=/articles/index\\.html>Articles</a>",
+      "<a href=/bn/prabondho/index.html>প্রবন্ধ</a>"
+    ],
+    [
+      "<a href=/made-with-static-site-generator/index\\.html>Made with Static Site Generator</a>",
+      "<a href=/bn/static-site-generator-die-toiri/index.html>Static Site Generator দিয়ে তৈরি</a>"
+    ],
+    [
+      "<a href=/accessibility/index\\.html>Accessibility</a>",
+      "<a href=/bn/prabeshjogyota/index.html>প্রবেশযোগ্যতা</a>"
+    ],
+    [
+      "<a href=/privacy/index\\.html>Privacy</a>",
+      "<a href=/bn/goponiyota/index.html>গোপনীয়তা</a>"
+    ],
+    [
+      "<a href=/terms/index\\.html>Terms</a>",
+      "<a href=/bn/shorto/index.html>শর্তাবলি</a>"
+    ],
+    [
+      "© Copyright 2007 - 2026 - Sebastien Rousseau\\. All rights reserved\\.",
+      "© Copyright 2007 - 2026 - Sebastien Rousseau. সর্বস্বত্ব সংরক্ষিত।"
+    ],
+    [
+      ">Latest research<",
+      ">সর্বশেষ গবেষণা<"
+    ],
+    [
+      ">Featured articles<",
+      ">নির্বাচিত নিবন্ধ<"
+    ],
+    [
+      ">All articles<",
+      ">সব নিবন্ধ<"
+    ],
+    [
+      ">Read full article<",
+      ">সম্পূর্ণ নিবন্ধ পড়ুন<"
+    ],
+    [
+      ">By topic<",
+      ">বিষয় অনুযায়ী<"
+    ],
+    [
+      ">All topics<",
+      ">সব বিষয়<"
+    ],
+    [
+      ">By tag<",
+      ">ট্যাগ অনুযায়ী<"
+    ],
+    [
+      ">All tags<",
+      ">সব ট্যাগ<"
+    ],
+    [
+      ">Published<",
+      ">প্রকাশিত<"
+    ],
+    [
+      ">Updated<",
+      ">আপডেট<"
+    ],
+    [
+      ">Open source<",
+      ">Open source<"
+    ],
+    [
+      ">Subscribe<",
+      ">সাবস্ক্রাইব করুন<"
+    ],
+    [
+      ">Follow<",
+      ">অনুসরণ করুন<"
+    ],
+    [
+      "<p class=feat-eyebrow>Get in touch</p>",
+      "<p class=feat-eyebrow>যোগাযোগ</p>"
+    ],
+    [
+      ">Drop me a line<",
+      ">যোগাযোগ<"
+    ],
+    [
+      ">Learn more<",
+      ">আরও জানুন<"
+    ],
+    [
+      ">Nearly two decades of in-house payments and digital product leadership at HSBC, PayPal, Barclays, Shazam, AKQA, and Virgin Group\\.</p>",
+      ">HSBC, PayPal, Barclays, Shazam, AKQA এবং Virgin Group-এ পেমেন্ট ও ডিজিটাল পণ্যে প্রায় দুই দশকের ইন-হাউস নেতৃত্ব।</p>"
+    ],
+    [
+      ">Authored &amp; maintained<",
+      ">রচিত ও রক্ষণাবেক্ষণ করা<"
+    ],
+    [
+      "alt=\"PayPal logo\"",
+      "alt=\"PayPal লোগো\""
+    ],
+    [
+      "alt=\"Barclays logo\"",
+      "alt=\"Barclays লোগো\""
+    ],
+    [
+      "alt=\"Shazam logo\"",
+      "alt=\"Shazam লোগো\""
+    ],
+    [
+      "alt=\"AKQA logo\"",
+      "alt=\"AKQA লোগো\""
+    ],
+    [
+      "alt=\"Virgin logo\"",
+      "alt=\"Virgin লোগো\""
+    ],
+    [
+      "alt=\"HSBC logo\"",
+      "alt=\"HSBC লোগো\""
+    ],
+    [
+      ">Read the white paper</a>",
+      ">হোয়াইট পেপারটি পড়ুন</a>"
+    ],
+    [
+      ">Read the article<",
+      ">নিবন্ধটি পড়ুন<"
+    ],
+    [
+      ">Read the paper<",
+      ">গবেষণাপত্রটি পড়ুন<"
+    ],
+    [
+      ">See all articles\\b",
+      ">সব নিবন্ধ দেখুন"
+    ],
+    [
+      ">Quantum<",
+      ">কোয়ান্টাম<"
+    ],
+    [
+      ">Quantum · Banking<",
+      ">কোয়ান্টাম · ব্যাংকিং<"
+    ],
+    [
+      ">Quantum · Cryptography<",
+      ">কোয়ান্টাম · ক্রিপ্টোগ্রাফি<"
+    ],
+    [
+      ">Payments · Stablecoins<",
+      ">পেমেন্ট · স্টেবলকয়েন<"
+    ],
+    [
+      ">Payments · ISO 20022<",
+      ">পেমেন্ট · ISO 20022<"
+    ],
+    [
+      ">Python · Payments<",
+      ">Python · পেমেন্ট<"
+    ],
+    [
+      ">Python · Cross-border<",
+      ">Python · ক্রস-বর্ডার<"
+    ],
+    [
+      ">Python · Finance<",
+      ">Python · Finance<"
+    ],
+    [
+      ">Rust · Security<",
+      ">Rust · নিরাপত্তা<"
+    ],
+    [
+      ">Rust · Quantum<",
+      ">Rust · কোয়ান্টাম<"
+    ],
+    [
+      ">Rust · YAML<",
+      ">Rust · YAML<"
+    ],
+    [
+      ">Browse all projects<",
+      ">সব প্রকল্প ব্রাউজ করুন<"
+    ],
+    [
+      ">Career<",
+      ">কর্মজীবন<"
+    ],
+    [
+      ">Where I've worked\\.<",
+      ">যেসব প্রতিষ্ঠানে আমি কাজ করেছি।<"
+    ],
+    [
+      "aria-label=\"Newsletter signup\"",
+      "aria-label=\"নিউজলেটার সাবস্ক্রিপশন\""
+    ],
+    [
+      "aria-label=\"Sebastien Rousseau home\"",
+      "aria-label=\"Sebastien Rousseau হোম\""
+    ],
+    [
+      "aria-label=\"Toggle navigation\"",
+      "aria-label=\"নেভিগেশন টগল করুন\""
+    ],
+    [
+      "aria-label=\"Switch to dark theme\"",
+      "aria-label=\"ডার্ক থিম চালু করুন\""
+    ],
+    [
+      "aria-label=\"Switch to light theme\"",
+      "aria-label=\"লাইট থিম চালু করুন\""
+    ],
+    [
+      "aria-label=\"Search \\(Cmd or Ctrl \\+ K\\)\"",
+      "aria-label=\"অনুসন্ধান (Cmd বা Ctrl + K)\""
+    ],
+    [
+      "title=\"Search \\(⌘K\\)\"",
+      "title=\"অনুসন্ধান (⌘K)\""
+    ],
+    [
+      "aria-label=\"Get in touch\"",
+      "aria-label=\"যোগাযোগ\""
+    ],
+    [
+      "aria-label=\"Back to top\"",
+      "aria-label=\"উপরে ফিরুন\""
+    ],
+    [
+      "aria-label=\"Social links\"",
+      "aria-label=\"সামাজিক লিঙ্ক\""
+    ],
+    [
+      "aria-label=\"Article summary\"",
+      "aria-label=\"নিবন্ধ সারাংশ\""
+    ],
+    [
+      "aria-label=\"About the author\"",
+      "aria-label=\"লেখক সম্পর্কে\""
+    ],
+    [
+      ">Full profile</a>",
+      ">সম্পূর্ণ প্রোফাইল</a>"
+    ],
+    [
+      ">Securing the future of banking<br>with agentic AI<br>and post-quantum cryptography\\.</h1>",
+      ">ব্যাংকিংয়ের ভবিষ্যৎ সুরক্ষিত করা<br>এজেন্টিক এআই<br>এবং পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফির মাধ্যমে।</h1>"
+    ],
+    [
+      ">Built for the edge\\. Architected for uncompromising resilience\\. Powering the next generation of global payments\\.</p>",
+      ">এজের জন্য নির্মিত। আপসহীন স্থিতিস্থাপকতার জন্য পরিকল্পিত। বিশ্বব্যাপী পেমেন্টের পরবর্তী প্রজন্মকে শক্তি যোগাচ্ছে।</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>Hand-authoring <strong>ISO 20022 pain\\.001</strong> is fragile under SEPA and SWIFT cutovers\\.</dd></div><div><dt>Approach</dt><dd>Schema-driven Python that maps CSV or SQLite into validated payment XML\\.</dd></div><div><dt>Outcome</dt><dd>Ops ship pain\\.001 in minutes; the audit trail survives the migration\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> ISO 20022 · SEPA \\+ SWIFT</p>",
+      "<dl class=pao><div><dt>সমস্যা</dt><dd>SEPA এবং SWIFT রূপান্তরের সময় <strong>ISO 20022 pain.001</strong> হাতে তৈরি করা ঝুঁকিপূর্ণ।</dd></div><div><dt>পদ্ধতি</dt><dd>CSV বা SQLite থেকে যাচাইকৃত পেমেন্ট XML-এ রূপান্তরকারী Schema-চালিত Python।</dd></div><div><dt>ফলাফল</dt><dd>অপারেশন দল মিনিটের মধ্যে pain.001 প্রেরণ করে; অডিট ট্রেইল মাইগ্রেশনের পরেও অক্ষুণ্ণ থাকে।</dd></div></dl><p class=proj-metric><span class=proj-metric-label>প্রভাব</span> ISO 20022 · SEPA + SWIFT</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>FI-to-FI credit transfers fail audit when XSD, IBAN and PII rules diverge\\.</dd></div><div><dt>Approach</dt><dd>One library: JSON Schema, XSD, IBAN across 75 countries, GDPR-grade masking\\.</dd></div><div><dt>Outcome</dt><dd>Cross-border credit transfers that pass first-time at the regulator\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> 75 countries · IBAN</p>",
+      "<dl class=pao><div><dt>সমস্যা</dt><dd>XSD, IBAN এবং PII নিয়ম ভিন্ন হলে FI-to-FI ক্রেডিট ট্রান্সফার অডিটে ব্যর্থ হয়।</dd></div><div><dt>পদ্ধতি</dt><dd>একটি লাইব্রেরি: ৭৫টি দেশে JSON Schema, XSD, IBAN এবং GDPR-মানের মাস্কিং।</dd></div><div><dt>ফলাফল</dt><dd>ক্রস-বর্ডার ক্রেডিট ট্রান্সফার যা প্রথমবারেই নিয়ন্ত্রকের কাছে পাস হয়।</dd></div></dl><p class=proj-metric><span class=proj-metric-label>প্রভাব</span> ৭৫টি দেশ · IBAN</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>Statement formats trap reconciliation teams in manual rekeying\\.</dd></div><div><dt>Approach</dt><dd>One Python toolkit that normalises multi-format statements with audit-grade lineage\\.</dd></div><div><dt>Outcome</dt><dd>Reconciliation runs without bespoke per-bank glue code\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> Multi-format · Audit-grade</p>",
+      "<dl class=pao><div><dt>সমস্যা</dt><dd>স্টেটমেন্ট ফরম্যাট রিকনসিলিয়েশন দলকে ম্যানুয়াল পুনরায় এন্ট্রিতে আটকে রাখে।</dd></div><div><dt>পদ্ধতি</dt><dd>একটি Python টুলকিট যা অডিট-মানের বংশপরম্পরা সহ বহু-ফরম্যাট স্টেটমেন্ট স্বাভাবিক করে।</dd></div><div><dt>ফলাফল</dt><dd>রিকনসিলিয়েশন প্রতিটি ব্যাংকের জন্য কাস্টম গ্লু কোড ছাড়াই চলে।</dd></div></dl><p class=proj-metric><span class=proj-metric-label>প্রভাব</span> বহু-ফরম্যাট · অডিট-মান</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>Pre-PQC hashing libraries leave credential stores quantum-exposed\\.</dd></div><div><dt>Approach</dt><dd>Memory-safe Rust hash and digest library with a post-quantum posture\\.</dd></div><div><dt>Outcome</dt><dd>Drop-in secure hashing for services planning PQC migration\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> Memory-safe · Rust</p>",
+      "<dl class=pao><div><dt>সমস্যা</dt><dd>Pre-PQC হ্যাশিং লাইব্রেরি ক্রেডেনশিয়াল স্টোরকে কোয়ান্টাম-উন্মুক্ত রাখে।</dd></div><div><dt>পদ্ধতি</dt><dd>post-quantum অবস্থান সহ মেমোরি-নিরাপদ Rust হ্যাশ ও ডাইজেস্ট লাইব্রেরি।</dd></div><div><dt>ফলাফল</dt><dd>PQC মাইগ্রেশন পরিকল্পনাকারী সেবাগুলোর জন্য ড্রপ-ইন নিরাপদ হ্যাশিং।</dd></div></dl><p class=proj-metric><span class=proj-metric-label>প্রভাব</span> মেমোরি-নিরাপদ · Rust</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>Tier-1 banks carry harvest-now-decrypt-later exposure on every TLS session\\.</dd></div><div><dt>Approach</dt><dd>Pure-Rust <strong>CRYSTALS-Kyber</strong> \\(NIST FIPS 203\\) that plugs into existing auth flows\\.</dd></div><div><dt>Outcome</dt><dd>Post-quantum key exchange in production-grade Rust, independently validated\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> NIST FIPS 203</p>",
+      "<dl class=pao><div><dt>সমস্যা</dt><dd>Tier-1 ব্যাংকগুলো প্রতিটি TLS সেশনে harvest-now-decrypt-later ঝুঁকি বহন করে।</dd></div><div><dt>পদ্ধতি</dt><dd>বিদ্যমান অথ ফ্লোতে সংযুক্ত pure-Rust <strong>CRYSTALS-Kyber</strong> (NIST FIPS 203)।</dd></div><div><dt>ফলাফল</dt><dd>প্রোডাকশন-মানের Rust-এ post-quantum কী এক্সচেঞ্জ, স্বাধীনভাবে যাচাইকৃত।</dd></div></dl><p class=proj-metric><span class=proj-metric-label>প্রভাব</span> NIST FIPS 203</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>AI, MCP and config pipelines run on YAML parsers with C-backed UB and silent spec drift\\.</dd></div><div><dt>Approach</dt><dd>Pure-Rust YAML 1\\.2 across library, CLI, LSP, MCP and WASM — zero unsafe, full spec\\.</dd></div><div><dt>Outcome</dt><dd>YAML pipelines that stop being the supply-chain weak link\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> 406 \\/ 406 spec · 0 unsafe</p>",
+      "<dl class=pao><div><dt>সমস্যা</dt><dd>AI, MCP এবং কনফিগ পাইপলাইন C-ব্যাকড UB এবং নীরব স্পেক বিচ্যুতি সহ YAML পার্সারে চলে।</dd></div><div><dt>পদ্ধতি</dt><dd>লাইব্রেরি, CLI, LSP, MCP এবং WASM জুড়ে pure-Rust YAML 1.2 — শূন্য unsafe, সম্পূর্ণ স্পেক।</dd></div><div><dt>ফলাফল</dt><dd>YAML পাইপলাইন যা সাপ্লাই-চেইনের দুর্বল লিঙ্ক হওয়া বন্ধ করে।</dd></div></dl><p class=proj-metric><span class=proj-metric-label>প্রভাব</span> 406 / 406 স্পেক · 0 unsafe</p>"
+    ],
+    [
+      ">Open-source payments, post-quantum security, and applied AI for financial services\\.</p>",
+      ">ওপেন-সোর্স পেমেন্ট, পোস্ট-কোয়ান্টাম নিরাপত্তা এবং আর্থিক পরিষেবার জন্য ফলিত এআই।</p>"
+    ],
+    [
+      "<p class=\"feat-eyebrow\">Proof</p>",
+      "<p class=\"feat-eyebrow\">প্রমাণ</p>"
+    ],
+    [
+      ">By the numbers\\.</h2>",
+      ">সংখ্যায়।</h2>"
+    ],
+    [
+      ">(?:Open source for the future of banking and finance\\.|Planning an ISO 20022 or post-quantum migration\\?)</h2>",
+      ">ব্যাংকিং ও অর্থায়নের ভবিষ্যতের জন্য ওপেন সোর্স।</h2>"
+    ],
+    [
+      "(class=\"offer-link\" href=\"[^\"]*\">)Learn more <span",
+      "\\g<1>আরও জানুন <span"
+    ]
+  ]
+}

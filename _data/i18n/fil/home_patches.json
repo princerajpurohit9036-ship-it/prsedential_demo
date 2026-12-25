@@ -1,0 +1,361 @@
+{
+  "_comment": "DRAFT home-page chrome patches — DRAFT pending native review. (auto-derived from AR template; DRAFT, needs native review)",
+  "patches": [
+    [
+      ">Authored &amp; maintained<",
+      ">Sinulat at pinananatili<"
+    ],
+    [
+      ">Authored & maintained<",
+      ">Sinulat at pinananatili<"
+    ],
+    [
+      ">Securing the future of banking<br>with agentic AI<br>and post-quantum cryptography\\.</h1>",
+      ">Sinisiguro ang kinabukasan ng pagbabangko<br>gamit ang agentic AI<br>at post-quantum cryptography.</h1>"
+    ],
+    [
+      ">Built for the edge\\. Architected for uncompromising resilience\\. Powering the next generation of global payments\\.</p>",
+      ">Itinatag para sa edge. Idinisenyo para sa walang-kompromisong katatagan. Pinapagana ang susunod na henerasyon ng global na pagbabayad.</p>"
+    ],
+    [
+      "id=practice>Open source for the<br>future of finance\\.</h2>",
+      "id=practice>Open source para sa<br>kinabukasan ng finance.</h2>"
+    ],
+    [
+      ">(?:Open source for the future of finance|Open-source foundations for wholesale finance)\\.<",
+      ">Open source para sa kinabukasan ng finance.<"
+    ],
+    [
+      ">A portfolio of Python, Rust and JavaScript libraries I created and maintain\\. Open source, free to use, and applied to wholesale payments, cross-border settlement, financial data and quantum-resistant cryptography\\.<",
+      ">Isang portfolio ng mga Python, Rust at JavaScript library na ginawa at pinananatili ko. Open source, libreng gamitin, at inilapat sa wholesale payments, cross-border settlement, financial data at quantum-resistant cryptography.<"
+    ],
+    [
+      ">Browse all projects<",
+      ">I-browse ang lahat ng proyekto<"
+    ],
+    [
+      ">Python · Payments<",
+      ">Python · Payments<"
+    ],
+    [
+      ">Python · Cross-border<",
+      ">Python · Cross-border<"
+    ],
+    [
+      ">Python · Finance<",
+      ">Python · Finance<"
+    ],
+    [
+      ">Rust · Security<",
+      ">Rust · Security<"
+    ],
+    [
+      ">Rust · Quantum<",
+      ">Rust · Quantum<"
+    ],
+    [
+      ">Rust · YAML<",
+      ">Rust · YAML<"
+    ],
+    [
+      ">Learn about ([A-Za-z0-9 ()_-]+)</a>",
+      ">Matuto tungkol sa \\1</a>"
+    ],
+    [
+      "<p>A Python library that automates <strong>ISO 20022 pain\\.001</strong> payment file creation from CSV or SQLite\\.\\s*Built for the global migration from MT/MX to structured messages across SWIFT, SEPA and major schemes\\.</p>",
+      "<p>Isang aklatang Python na nag-o-otomatisa ng paglikha ng talaksang pagbabayad na <strong>ISO 20022 pain.001</strong> mula sa CSV o SQLite. Idinisenyo para sa pandaigdigang migrasyon tungo sa nakabalangkas na mensaheng rentas-sempadan.</p>"
+    ],
+    [
+      "<p>Generate, validate and deliver <strong>ISO 20022 pacs\\.008</strong> FI-to-FI customer credit transfer messages\\.\\s*JSON Schema, XSD validation, IBAN across 75 countries, GDPR/PCI-DSS-compliant PII masking\\.</p>",
+      "<p>Lumikha, magpatunay at maghatid ng mga mensaheng credit transfer ng kliyente sa pagitan ng mga institusyong pinansiyal na <strong>ISO 20022 pacs.008</strong>. Pagpapatunay sa pamamagitan ng JSON Schema + XSD, IBAN sa 75 bansa, at pagtatago ng personal na datos na sumusunod sa GDPR/PCI-DSS.</p>"
+    ],
+    [
+      "<p>A finance-grade Python toolkit that turns multi-format bank statements into structured data\\.\\s*Designed for the realities of real-world statement files and the audit demands of regulated environments\\.</p>",
+      "<p>Isang kasangkapang Python na pang-pinansiya na nagbabago ng mga bank statement sa iba't ibang format tungo sa nakabalangkas na datos. Idinisenyo para sa tunay na kalagayan ng mga talaksan ng statement at sa mga kahingian ng pag-audit sa reguladong kapaligiran.</p>"
+    ],
+    [
+      "<p>A Rust library implementing <strong>secure hash and digest algorithms</strong> for password encryption and verification\\.\\s*Designed with a quantum-resistant posture for the post-PQC era of authentication\\.</p>",
+      "<p>Isang aklatang Rust na naglalapat ng <strong>ligtas na mga algoritmo ng hash at digest</strong> para sa pag-encrypt at pagpapatunay ng password. Idinisenyo nang may tindig na lumalaban sa quantum computing.</p>"
+    ],
+    [
+      "<p>A robust Rust implementation of <strong>CRYSTALS-Kyber</strong>, the NIST FIPS 203 standard for general-purpose post-quantum encryption\\.\\s*The foundation for quantum-resistant payment authentication\\.</p>",
+      "<p>Isang matatag na implementasyon sa Rust ng <strong>CRYSTALS-Kyber</strong>, ang pamantayang NIST FIPS 203 para sa pangkalahatang pag-encrypt na post-quantum. Saligan ng awtentikasyon sa pagbabayad.</p>"
+    ],
+    [
+      "<p>A <strong>pure-Rust YAML 1\\.2 ecosystem</strong>\\. Zero unsafe, 100% spec compliance \\(406 / 406 official suite\\), streaming-first serde, lossless CST and JSON-Schema validation\\.\\s*Library \\+ CLI \\(noyafmt, noyavalidate\\) \\+ LSP \\+ MCP \\+ WASM bindings\\.</p>",
+      "<p><strong>Isang ekosistemang YAML 1.2 na buong-buong nakasulat sa Rust</strong>. Walang unsafe, 100% pagsunod sa espesipikasyon (406 / 406 ng opisyal na suite), serde na nauuna ang streaming, CST na walang pagkawala, at pagpapatunay sa pamamagitan ng JSON Schema. Aklatan + CLI (noyafmt, noyavalidate) + LSP + MCP + mga bigkis na WASM.</p>"
+    ],
+    [
+      "Quantum computing threatens the cryptographic foundations of financial services\\.\\s*Payments, from real-time to cross-border settlement, rely on protections that quantum computing will eventually render obsolete\\.",
+      "Binabanta ng quantum computing ang mga saligang kriptograpiko ng mga serbisyong pinansiyal. Ang mga pagbabayad — mula real time hanggang settlement na rentas-sempadan — ay nakasandig sa mga proteksiyong gagawing lipas ng quantum computing sa bandang huli."
+    ],
+    [
+      ">Quantum-Safe Payments white paper · September 2025 · Read the paper<",
+      ">Quantum-Safe Payments white paper · September 2025 · Basahin ang paper<"
+    ],
+    [
+      ">Read the paper<",
+      ">Basahin ang white paper<"
+    ],
+    [
+      ">Quantum-Safe Payments\\.</h2>",
+      ">Quantum-safe payments.</h2>"
+    ],
+    [
+      ">Quantum-Safe Payments\\.<",
+      ">Quantum-safe payments.<"
+    ],
+    [
+      ">Industry white paper for the Emerging Payments Association Asia\\.\\s*The structural threat quantum computing poses to payment infrastructure, and the case for coordinated action now\\.<",
+      ">Industry white paper para sa Emerging Payments Association Asia. Ang structural threat ng quantum computing sa payment infrastructure, at ang dahilan para sa coordinated action ngayon.<"
+    ],
+    [
+      ">Why the payments industry must act now\\.<",
+      ">Bakit kailangang kumilos na ang industriya ng payments.<"
+    ],
+    [
+      ">Regulators are treating harvest-now-decrypt-later as a credible present risk\\. This paper outlines the structural threat and the urgent case for coordinated action across wholesale payment rails\\.</p>",
+      ">Itinuturing na ng mga tagapagregula ang \"anihin ngayon, i-decrypt mamaya\" bilang isang kapani-paniwalang panganib sa kasalukuyan. Binabalangkas ng papel na ito ang banta sa istruktura at ang kagyat na pangangailangan ng nagkakaisang pagkilos sa mga daluyan ng wholesale na pagbabayad.</p>"
+    ],
+    [
+      ">Latest<",
+      ">Pinakabago<"
+    ],
+    [
+      ">From the desk\\.<",
+      ">Mula sa mesa.<"
+    ],
+    [
+      ">Recent research and writing on quantum-safe cryptography, ISO 20022 migration and the future of wholesale payments\\.<",
+      ">Kamakailang research at pagsusulat sa quantum-safe cryptography, ISO 20022 migration at kinabukasan ng wholesale payments.<"
+    ],
+    [
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>Hindi maaaring magbayad ng yield ang mga stablecoin sa ilalim ng GENIUS Act. Ipinapakita ng mga paghahain ng BRSRV at BSTBL ng BlackRock ang paraan sa paligid nito — isang tokenisadong money market fund na tumatakbo katabi ng isang reguladong stablecoin upang maghatid ng yield sa pamamagitan ng isang katabing daluyang sumusunod sa batas.</p>"
+    ],
+    [
+      "<p class=newsroom-excerpt>Quantum risk has moved from research curiosity to active regulatory mandate\\. With the G7 roadmap published in January 2026 and BIS Project Leap proving feasibility in live payment systems, the board-level question is no longer whether to migrate\\.</p>",
+      "<p class=newsroom-excerpt>Ang panganib na quantum ay lumipat mula pag-uusisang pampananaliksik tungo sa aktibong utos ng regulasyon. Sa paglalathala ng mapa ng G7 noong Enero 2026 at sa pagpapatunay ng BIS Project Leap ng pagiging posible nito sa mga sistemang pagbabayad na nasa produksiyon, ang tanong sa antas ng lupon ay hindi na kung dapat bang lumipat.</p>"
+    ],
+    [
+      "<p class=newsroom-excerpt>From November 2026, SWIFT CBPR\\+ rejects unstructured postal addresses in cross-border payment messages\\. Six months out, 65% of pacs\\.008 messages still ship non-compliant addresses and 44% of banks remain behind on the remediation programme\\.</p>",
+      "<p class=newsroom-excerpt>Mula Nobyembre 2026, tatanggihan ng SWIFT CBPR+ ang mga adres na hindi nakabalangkas sa mga mensahe ng pagbabayad na rentas-sempadan. Anim na buwan bago iyon, 65% pa rin ng mga mensaheng pacs.008 ang ipinapadala nang may adres na hindi sumusunod, habang 44% ng mga bangko ay huli sa programa ng pagwawasto.</p>"
+    ],
+    [
+      ">See all articles\\b",
+      ">Tingnan ang lahat ng artikulo"
+    ],
+    [
+      "<p class=feat-eyebrow>Get in touch</p>",
+      "<p class=feat-eyebrow>Makipag-ugnayan</p>"
+    ],
+    [
+      ">Unlocking the Future of Banking and Financial Services\\.<br>Discover the latest news from</h2>",
+      ">Pagbubukas ng kinabukasan ng Banking at Financial Services.<br>Tuklasin ang pinakabagong balita mula kay</h2>"
+    ],
+    [
+      "<p class=\\\"feat-sub center\\\">Whether it's wholesale payments strategy, ISO 20022 migration, or quantum-safe cryptography for financial services\\. Happy to talk\\.</p>",
+      "<p class=\"feat-sub center\">Maging tungkol man sa wholesale payments strategy, ISO 20022 migration, o quantum-safe cryptography para sa financial services. Masaya akong kausapin.</p>"
+    ],
+    [
+      ">Start a conversation</a>",
+      ">Magsimula ng usapan</a>"
+    ],
+    [
+      "<a class=pill href=\"?/articles/index\\.html\"?>Read latest research</a>",
+      "<a class=pill href=\"/fil/mga-artikulo/index.html\">Basahin ang pinakabagong research</a>"
+    ],
+    [
+      "<a class=\"pill(?: ghost)?\" href=\"?/contact/index\\.html\"?>Get in touch</a>",
+      "<a class=\"pill ghost\" href=\"/fil/makipag-ugnayan/index.html\">Makipag-ugnayan</a>"
+    ],
+    [
+      "href=\"?/papers/index\\.html\"?>Read the paper</a>",
+      "href=\"/fil/mga-publikasyon/index.html\">Basahin ang white paper</a>"
+    ],
+    [
+      "href=\"?/2026-05-15[^\"]*\"?>Read the article</a>",
+      "href=\"/fil/2026-05-15-rendement-cache-decryptage-depots-blackrock-brsrv-bstbl-genius-act/index.html\">Basahin ang artikulo</a>"
+    ],
+    [
+      "<h2 class=ap-foot-title>Writing</h2>",
+      "<h2 class=ap-foot-title>Pagsusulat</h2>"
+    ],
+    [
+      "<h2 class=ap-foot-title>Work</h2>",
+      "<h2 class=ap-foot-title>Trabaho</h2>"
+    ],
+    [
+      "<h2 class=ap-foot-title>Reach</h2>",
+      "<h2 class=ap-foot-title>Makipag-ugnayan</h2>"
+    ],
+    [
+      "<a href=/about/index\\.html>About</a>",
+      "<a href=/fil/tungkol-sa-akin/index.html>Tungkol</a>"
+    ],
+    [
+      "<a href=/papers/index\\.html>Papers</a>",
+      "<a href=/fil/mga-publikasyon/index.html>Mga publikasyon</a>"
+    ],
+    [
+      "<a href=/projects/index\\.html>Projects</a>",
+      "<a href=/fil/mga-proyekto/index.html>Mga proyekto</a>"
+    ],
+    [
+      "<a href=/playlists/index\\.html>Playlists</a>",
+      "<a href=/fil/mga-playlist/index.html>Mga playlist</a>"
+    ],
+    [
+      "<a href=/contact/index\\.html>Contact</a>",
+      "<a href=/fil/makipag-ugnayan/index.html>Makipag-ugnayan</a>"
+    ],
+    [
+      "<a href=/tags/index\\.html>Tags</a>",
+      "<a href=/fil/mga-tag/index.html>Mga tag</a>"
+    ],
+    [
+      "<a href=/articles/index\\.html>Articles</a>",
+      "<a href=/fil/mga-artikulo/index.html>Mga artikulo</a>"
+    ],
+    [
+      "<a href=/made-with-static-site-generator/index\\.html>Made with Static Site Generator</a>",
+      "<a href=/fil/ginawa-sa-static-site-generator/index.html>Ginawa sa Static Site Generator</a>"
+    ],
+    [
+      "<a href=/accessibility/index\\.html>Accessibility</a>",
+      "<a href=/fil/pagiging-accessible/index.html>Pagiging accessible</a>"
+    ],
+    [
+      "<a href=/privacy/index\\.html>Privacy</a>",
+      "<a href=/fil/pagkapribado/index.html>Pagkapribado</a>"
+    ],
+    [
+      "<a href=/terms/index\\.html>Terms</a>",
+      "<a href=/fil/mga-tuntunin/index.html>Mga tuntunin</a>"
+    ],
+    [
+      ">Career<",
+      ">Karera<"
+    ],
+    [
+      ">Where I've worked\\.<",
+      ">Mga kumpanyang pinagtrabahuhan ko.<"
+    ],
+    [
+      ">Nearly two decades of in-house payments and digital product leadership at HSBC, PayPal, Barclays, Shazam, AKQA, and Virgin Group\\.</p>",
+      ">Halos dalawang dekada ng in-house na pamumuno sa payments at digital na produkto sa HSBC, PayPal, Barclays, Shazam, AKQA, at Virgin Group.</p>"
+    ],
+    [
+      "alt=\"PayPal logo\"",
+      "alt=\"Logo ng PayPal\""
+    ],
+    [
+      "alt=\"Barclays logo\"",
+      "alt=\"Logo ng Barclays\""
+    ],
+    [
+      "alt=\"Shazam logo\"",
+      "alt=\"Logo ng Shazam\""
+    ],
+    [
+      "alt=\"AKQA logo\"",
+      "alt=\"Logo ng AKQA\""
+    ],
+    [
+      "alt=\"Virgin logo\"",
+      "alt=\"Logo ng Virgin\""
+    ],
+    [
+      "alt=\"HSBC logo\"",
+      "alt=\"Logo ng HSBC\""
+    ],
+    [
+      ">Read more<",
+      ">Basahin pa<"
+    ],
+    [
+      ">Read the article<",
+      "<>Basahin ang artikulo<"
+    ],
+    [
+      ">Read latest research<",
+      ">Basahin ang pinakabagong research<"
+    ],
+    [
+      ">Read full article<",
+      "<>Basahin ang buong artikulo<"
+    ],
+    [
+      ">Get in touch ›</a>",
+      ">Makipag-ugnayan ›</a>"
+    ],
+    [
+      ">Payments · Stablecoins<",
+      ">Payments · Stablecoins<"
+    ],
+    [
+      ">Payments · ISO 20022<",
+      ">Payments · ISO 20022<"
+    ],
+    [
+      ">Quantum<",
+      ">Quantum<"
+    ],
+    [
+      ">Quantum · Banking<",
+      ">Quantum · Banking<"
+    ],
+    [
+      ">Quantum · Cryptography<",
+      ">Quantum · Cryptography<"
+    ],
+    [
+      ">Read the white paper</a>",
+      ">Basahin ang white paper</a>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>Hand-authoring <strong>ISO 20022 pain\\.001</strong> is fragile under SEPA and SWIFT cutovers\\.</dd></div><div><dt>Approach</dt><dd>Schema-driven Python that maps CSV or SQLite into validated payment XML\\.</dd></div><div><dt>Outcome</dt><dd>Ops ship pain\\.001 in minutes; the audit trail survives the migration\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> ISO 20022 · SEPA \\+ SWIFT</p>",
+      "<dl class=pao><div><dt>Problema</dt><dd>Ang mano-manong paggawa ng <strong>ISO 20022 pain.001</strong> ay pabigat sa ilalim ng SEPA at SWIFT na cutover.</dd></div><div><dt>Diskarte</dt><dd>Schema-driven na Python na nagma-map ng CSV o SQLite sa validated na payment XML.</dd></div><div><dt>Resulta</dt><dd>Naipapadala ng Ops ang pain.001 sa loob ng ilang minuto; nananatiling buo ang audit trail matapos ang migration.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Epekto</span> ISO 20022 · SEPA + SWIFT</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>FI-to-FI credit transfers fail audit when XSD, IBAN and PII rules diverge\\.</dd></div><div><dt>Approach</dt><dd>One library: JSON Schema, XSD, IBAN across 75 countries, GDPR-grade masking\\.</dd></div><div><dt>Outcome</dt><dd>Cross-border credit transfers that pass first-time at the regulator\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> 75 countries · IBAN</p>",
+      "<dl class=pao><div><dt>Problema</dt><dd>Nabibigo ang FI-to-FI credit transfers sa audit kapag nagkakaiba ang XSD, IBAN, at PII rules.</dd></div><div><dt>Diskarte</dt><dd>Isang library: JSON Schema, XSD, IBAN sa 75 na bansa, masking na may GDPR-grade.</dd></div><div><dt>Resulta</dt><dd>Cross-border credit transfers na pumapasa sa unang pagsubok sa regulator.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Epekto</span> 75 bansa · IBAN</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>Statement formats trap reconciliation teams in manual rekeying\\.</dd></div><div><dt>Approach</dt><dd>One Python toolkit that normalises multi-format statements with audit-grade lineage\\.</dd></div><div><dt>Outcome</dt><dd>Reconciliation runs without bespoke per-bank glue code\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> Multi-format · Audit-grade</p>",
+      "<dl class=pao><div><dt>Problema</dt><dd>Nagtutrap ang mga format ng statement sa mga reconciliation team sa manu-manong pag-rekey.</dd></div><div><dt>Diskarte</dt><dd>Isang Python toolkit na nag-no-normalize ng multi-format na mga statement na may audit-grade lineage.</dd></div><div><dt>Resulta</dt><dd>Tumatakbo ang reconciliation nang walang bespoke na glue code para sa bawat bangko.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Epekto</span> Multi-format · Audit-grade</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>Pre-PQC hashing libraries leave credential stores quantum-exposed\\.</dd></div><div><dt>Approach</dt><dd>Memory-safe Rust hash and digest library with a post-quantum posture\\.</dd></div><div><dt>Outcome</dt><dd>Drop-in secure hashing for services planning PQC migration\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> Memory-safe · Rust</p>",
+      "<dl class=pao><div><dt>Problema</dt><dd>Iniiwan ng Pre-PQC hashing libraries ang mga credential store na quantum-exposed.</dd></div><div><dt>Diskarte</dt><dd>Memory-ligtas na Rust hash at digest library na may post-quantum na postura.</dd></div><div><dt>Resulta</dt><dd>Drop-in na secure hashing para sa mga serbisyong nagpaplano ng PQC migration.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Epekto</span> Memory-ligtas · Rust</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>Tier-1 banks carry harvest-now-decrypt-later exposure on every TLS session\\.</dd></div><div><dt>Approach</dt><dd>Pure-Rust <strong>CRYSTALS-Kyber</strong> \\(NIST FIPS 203\\) that plugs into existing auth flows\\.</dd></div><div><dt>Outcome</dt><dd>Post-quantum key exchange in production-grade Rust, independently validated\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> NIST FIPS 203</p>",
+      "<dl class=pao><div><dt>Problema</dt><dd>Ang mga Tier-1 na bangko ay may harvest-now-decrypt-later na exposure sa bawat TLS session.</dd></div><div><dt>Diskarte</dt><dd>Pure-Rust <strong>CRYSTALS-Kyber</strong> (NIST FIPS 203) na naka-plug sa mga umiiral na auth flow.</dd></div><div><dt>Resulta</dt><dd>Post-quantum key exchange sa production-grade na Rust, independyenteng na-validate.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Epekto</span> NIST FIPS 203</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>AI, MCP and config pipelines run on YAML parsers with C-backed UB and silent spec drift\\.</dd></div><div><dt>Approach</dt><dd>Pure-Rust YAML 1\\.2 across library, CLI, LSP, MCP and WASM — zero unsafe, full spec\\.</dd></div><div><dt>Outcome</dt><dd>YAML pipelines that stop being the supply-chain weak link\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> 406 \\/ 406 spec · 0 unsafe</p>",
+      "<dl class=pao><div><dt>Problema</dt><dd>Ang AI, MCP at config pipelines ay tumatakbo sa mga YAML parser na may C-backed UB at tahimik na spec drift.</dd></div><div><dt>Diskarte</dt><dd>Pure-Rust YAML 1.2 sa library, CLI, LSP, MCP at WASM — zero unsafe, buong spec.</dd></div><div><dt>Resulta</dt><dd>Mga YAML pipeline na hindi na magiging mahinang link ng supply chain.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Epekto</span> 406 / 406 spec · 0 unsafe</p>"
+    ],
+    [
+      ">Open-source payments, post-quantum security, and applied AI for financial services\\.</p>",
+      ">Open-source na pagbabayad, post-quantum na seguridad, at inilapat na AI para sa mga serbisyong pinansyal.</p>"
+    ],
+    [
+      "<p class=\"feat-eyebrow\">Proof</p>",
+      "<p class=\"feat-eyebrow\">Patunay</p>"
+    ],
+    [
+      ">By the numbers\\.</h2>",
+      ">Sa mga numero.</h2>"
+    ],
+    [
+      ">(?:Open source for the future of banking and finance\\.|Planning an ISO 20022 or post-quantum migration\\?)</h2>",
+      ">Open source para sa kinabukasan ng banking at finance.</h2>"
+    ],
+    [
+      "(class=\"offer-link\" href=\"[^\"]*\">)Learn more <span",
+      "\\g<1>Matuto pa <span"
+    ]
+  ]
+}

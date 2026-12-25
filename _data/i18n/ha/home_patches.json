@@ -1,0 +1,361 @@
+{
+  "_comment": "Hausa (ha) home-page chrome patches — DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
+  "patches": [
+    [
+      ">Skip to main content</a>",
+      ">Tsallaka zuwa babban abun ciki</a>"
+    ],
+    [
+      ">Get in touch ›</a>",
+      ">Tuntube mu ›</a>"
+    ],
+    [
+      ">Get in touch</a>",
+      ">Tuntube mu</a>"
+    ],
+    [
+      ">Read latest research<",
+      ">Karanta sabbin bincike<"
+    ],
+    [
+      ">Latest<",
+      ">Karanta sabbin bincike<"
+    ],
+    [
+      ">Read more<",
+      ">Karanta sabbin bincike<"
+    ],
+    [
+      "<h2 class=ap-foot-title>Writing</h2>",
+      "<h2 class=ap-foot-title>Rubuce-rubuce</h2>"
+    ],
+    [
+      "<h2 class=ap-foot-title>Work</h2>",
+      "<h2 class=ap-foot-title>Aiki</h2>"
+    ],
+    [
+      "<h2 class=ap-foot-title>Reach</h2>",
+      "<h2 class=ap-foot-title>Tuntuɓa</h2>"
+    ],
+    [
+      "<a href=/about/index\\.html>About</a>",
+      "<a href=/ha/game-da-mu/index.html>Game da mu</a>"
+    ],
+    [
+      "<a href=/papers/index\\.html>Papers</a>",
+      "<a href=/ha/takardun-bincike/index.html>Takardun bincike</a>"
+    ],
+    [
+      "<a href=/projects/index\\.html>Projects</a>",
+      "<a href=/ha/ayyukan/index.html>Ayyuka</a>"
+    ],
+    [
+      "<a href=/playlists/index\\.html>Playlists</a>",
+      "<a href=/ha/jerin-waka/index.html>Jerin waƙoƙi</a>"
+    ],
+    [
+      "<a href=/contact/index\\.html>Contact</a>",
+      "<a href=/ha/tuntube-mu/index.html>Tuntube mu</a>"
+    ],
+    [
+      "<a href=/tags/index\\.html>Tags</a>",
+      "<a href=/ha/tags/index.html>Tags</a>"
+    ],
+    [
+      "<a href=/articles/index\\.html>Articles</a>",
+      "<a href=/ha/labarai/index.html>Labarai</a>"
+    ],
+    [
+      "<a href=/made-with-static-site-generator/index\\.html>Made with Static Site Generator</a>",
+      "<a href=/ha/an-yi-da-static-site-generator/index.html>An yi da Static Site Generator</a>"
+    ],
+    [
+      "<a href=/accessibility/index\\.html>Accessibility</a>",
+      "<a href=/ha/isar-da-hannu/index.html>Samun dama</a>"
+    ],
+    [
+      "<a href=/privacy/index\\.html>Privacy</a>",
+      "<a href=/ha/sirri/index.html>Sirri</a>"
+    ],
+    [
+      "<a href=/terms/index\\.html>Terms</a>",
+      "<a href=/ha/sharudda/index.html>Sharuɗɗa</a>"
+    ],
+    [
+      "© Copyright 2007 - 2026 - Sebastien Rousseau\\. All rights reserved\\.",
+      "© Copyright 2007 - 2026 - Sebastien Rousseau. An kiyaye duk hakkokin."
+    ],
+    [
+      ">Latest research<",
+      ">Karanta sabbin bincike<"
+    ],
+    [
+      ">Featured articles<",
+      ">Karanta sabbin bincike<"
+    ],
+    [
+      ">All articles<",
+      ">Karanta sabbin bincike<"
+    ],
+    [
+      ">Read full article<",
+      ">Karanta sabbin bincike<"
+    ],
+    [
+      ">By topic<",
+      ">Bisa batu<"
+    ],
+    [
+      ">All topics<",
+      ">Duk batutuwa<"
+    ],
+    [
+      ">By tag<",
+      ">Bisa tag<"
+    ],
+    [
+      ">All tags<",
+      ">Duk tags<"
+    ],
+    [
+      ">Published<",
+      ">An buga<"
+    ],
+    [
+      ">Updated<",
+      ">An sabunta<"
+    ],
+    [
+      ">Open source<",
+      ">Open source<"
+    ],
+    [
+      ">Subscribe<",
+      ">Yi rajista<"
+    ],
+    [
+      ">Follow<",
+      ">Bi mu<"
+    ],
+    [
+      "<p class=feat-eyebrow>Get in touch</p>",
+      "<p class=feat-eyebrow>Tuntube mu</p>"
+    ],
+    [
+      ">Drop me a line<",
+      ">Tuntube mu<"
+    ],
+    [
+      ">Learn more<",
+      ">Ƙara koyo<"
+    ],
+    [
+      ">Nearly two decades of in-house payments and digital product leadership at HSBC, PayPal, Barclays, Shazam, AKQA, and Virgin Group\\.</p>",
+      ">Kusan shekaru ashirin na jagorancin biyan kuɗi da samfuran dijital a cikin gida a HSBC, PayPal, Barclays, Shazam, AKQA, da Virgin Group.</p>"
+    ],
+    [
+      ">Authored &amp; maintained<",
+      ">An rubuta kuma ana kulawa<"
+    ],
+    [
+      "alt=\"PayPal logo\"",
+      "alt=\"Tambarin PayPal\""
+    ],
+    [
+      "alt=\"Barclays logo\"",
+      "alt=\"Tambarin Barclays\""
+    ],
+    [
+      "alt=\"Shazam logo\"",
+      "alt=\"Tambarin Shazam\""
+    ],
+    [
+      "alt=\"AKQA logo\"",
+      "alt=\"Tambarin AKQA\""
+    ],
+    [
+      "alt=\"Virgin logo\"",
+      "alt=\"Tambarin Virgin\""
+    ],
+    [
+      "alt=\"HSBC logo\"",
+      "alt=\"Tambarin HSBC\""
+    ],
+    [
+      ">Read the white paper</a>",
+      ">Karanta farar takardar</a>"
+    ],
+    [
+      ">Read the article<",
+      ">Karanta labarin<"
+    ],
+    [
+      ">Read the paper<",
+      ">Karanta takardar<"
+    ],
+    [
+      ">See all articles\\b",
+      ">Duba duk labarai"
+    ],
+    [
+      ">Quantum<",
+      ">Kwantum<"
+    ],
+    [
+      ">Quantum · Banking<",
+      ">Kwantum · Banki<"
+    ],
+    [
+      ">Quantum · Cryptography<",
+      ">Kwantum · Kiriftografi<"
+    ],
+    [
+      ">Payments · Stablecoins<",
+      ">Biyan kuɗi · Stablecoins<"
+    ],
+    [
+      ">Payments · ISO 20022<",
+      ">Biyan kuɗi · ISO 20022<"
+    ],
+    [
+      ">Python · Payments<",
+      ">Python · Biyan kuɗi<"
+    ],
+    [
+      ">Python · Cross-border<",
+      ">Python · Ƙetare iyaka<"
+    ],
+    [
+      ">Python · Finance<",
+      ">Python · Finance<"
+    ],
+    [
+      ">Rust · Security<",
+      ">Rust · Tsaro<"
+    ],
+    [
+      ">Rust · Quantum<",
+      ">Rust · Kwantum<"
+    ],
+    [
+      ">Rust · YAML<",
+      ">Rust · YAML<"
+    ],
+    [
+      ">Browse all projects<",
+      ">Bincika duk ayyukan<"
+    ],
+    [
+      ">Career<",
+      ">Aiki<"
+    ],
+    [
+      ">Where I've worked\\.<",
+      ">Inda na yi aiki.<"
+    ],
+    [
+      "aria-label=\"Newsletter signup\"",
+      "aria-label=\"Yi rajistar wasiƙar labarai\""
+    ],
+    [
+      "aria-label=\"Sebastien Rousseau home\"",
+      "aria-label=\"Sebastien Rousseau gida\""
+    ],
+    [
+      "aria-label=\"Toggle navigation\"",
+      "aria-label=\"Maɓallin kewayawa\""
+    ],
+    [
+      "aria-label=\"Switch to dark theme\"",
+      "aria-label=\"Kunna jigon duhu\""
+    ],
+    [
+      "aria-label=\"Switch to light theme\"",
+      "aria-label=\"Kunna jigon haske\""
+    ],
+    [
+      "aria-label=\"Search \\(Cmd or Ctrl \\+ K\\)\"",
+      "aria-label=\"Bincika (Cmd ko Ctrl + K)\""
+    ],
+    [
+      "title=\"Search \\(⌘K\\)\"",
+      "title=\"Bincika (⌘K)\""
+    ],
+    [
+      "aria-label=\"Get in touch\"",
+      "aria-label=\"Tuntube mu\""
+    ],
+    [
+      "aria-label=\"Back to top\"",
+      "aria-label=\"Komawa sama\""
+    ],
+    [
+      "aria-label=\"Social links\"",
+      "aria-label=\"Hanyoyin sadarwa na zamantakewa\""
+    ],
+    [
+      "aria-label=\"Article summary\"",
+      "aria-label=\"Taƙaitaccen labari\""
+    ],
+    [
+      "aria-label=\"About the author\"",
+      "aria-label=\"Game da marubucin\""
+    ],
+    [
+      ">Full profile</a>",
+      ">Cikakken bayanin martaba</a>"
+    ],
+    [
+      ">Securing the future of banking<br>with agentic AI<br>and post-quantum cryptography\\.</h1>",
+      ">Tabbatar da makomar banki<br>tare da agentic AI<br>da post-quantum cryptography.</h1>"
+    ],
+    [
+      ">Built for the edge\\. Architected for uncompromising resilience\\. Powering the next generation of global payments\\.</p>",
+      ">An gina shi don edge. An tsara shi don juriya wadda ba ta yarda da sasanci ba. Yana ƙarfafa ƙarni na gaba na biyan kuɗi a duniya.</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>Hand-authoring <strong>ISO 20022 pain\\.001</strong> is fragile under SEPA and SWIFT cutovers\\.</dd></div><div><dt>Approach</dt><dd>Schema-driven Python that maps CSV or SQLite into validated payment XML\\.</dd></div><div><dt>Outcome</dt><dd>Ops ship pain\\.001 in minutes; the audit trail survives the migration\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> ISO 20022 · SEPA \\+ SWIFT</p>",
+      "<dl class=pao><div><dt>Matsala</dt><dd>Rubuta <strong>ISO 20022 pain.001</strong> da hannu baya yin ƙarfi a ƙarƙashin canjin SEPA da SWIFT.</dd></div><div><dt>Hanya</dt><dd>Python da ke amfani da tsarin schema don mayar da CSV ko SQLite zuwa XML na biyan kuɗi mai inganci.</dd></div><div><dt>Sakamakon</dt><dd>Ƙungiyar ayyuka na iya aika pain.001 cikin mintoci; bayanan bincike suna tsira bayan canjin tsarin.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Tasiri</span> ISO 20022 · SEPA + SWIFT</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>FI-to-FI credit transfers fail audit when XSD, IBAN and PII rules diverge\\.</dd></div><div><dt>Approach</dt><dd>One library: JSON Schema, XSD, IBAN across 75 countries, GDPR-grade masking\\.</dd></div><div><dt>Outcome</dt><dd>Cross-border credit transfers that pass first-time at the regulator\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> 75 countries · IBAN</p>",
+      "<dl class=pao><div><dt>Matsala</dt><dd>Canja wurin kuɗi na FI-to-FI ya kasa binciken kuɗi lokacin da ƙa'idodin XSD, IBAN da PII suka bambanta.</dd></div><div><dt>Hanya</dt><dd>Ɗaya dakin karatu: JSON Schema, XSD, IBAN a ƙasashe 75, toshewar mataki na GDPR.</dd></div><div><dt>Sakamakon</dt><dd>Canjin kuɗi na ƙasa da ƙasa da ke wucewa a karo na farko a wurin mai kula da tsarin.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Tasiri</span> Ƙasashe 75 · IBAN</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>Statement formats trap reconciliation teams in manual rekeying\\.</dd></div><div><dt>Approach</dt><dd>One Python toolkit that normalises multi-format statements with audit-grade lineage\\.</dd></div><div><dt>Outcome</dt><dd>Reconciliation runs without bespoke per-bank glue code\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> Multi-format · Audit-grade</p>",
+      "<dl class=pao><div><dt>Matsala</dt><dd>Tsare-tsaren bayanan asusun suna kama ƙungiyoyin sasantawa cikin sake shigar da bayanan da hannu.</dd></div><div><dt>Hanya</dt><dd>Ɗaya kayan aiki na Python da ke daidaita bayanan da yawa-tsari tare da layin bincike na matakin audit.</dd></div><div><dt>Sakamakon</dt><dd>Sasantawa na gudana ba tare da lambar haɗin gwiwa ta musamman ta kowace banki ba.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Tasiri</span> Tsari-da-yawa · Matakin Audit</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>Pre-PQC hashing libraries leave credential stores quantum-exposed\\.</dd></div><div><dt>Approach</dt><dd>Memory-safe Rust hash and digest library with a post-quantum posture\\.</dd></div><div><dt>Outcome</dt><dd>Drop-in secure hashing for services planning PQC migration\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> Memory-safe · Rust</p>",
+      "<dl class=pao><div><dt>Matsala</dt><dd>Dakunan karatu na hashing na Pre-PQC suna barin tarin takaddun shaida a buɗe ga quantum.</dd></div><div><dt>Hanya</dt><dd>Dakin karatu na hash da digest na Rust mai aminci na ƙwaƙwalwa tare da matsayin post-quantum.</dd></div><div><dt>Sakamakon</dt><dd>Hashing mai aminci na drop-in don sabis da ke shirin ƙaura PQC.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Tasiri</span> Aminci na ƙwaƙwalwa · Rust</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>Tier-1 banks carry harvest-now-decrypt-later exposure on every TLS session\\.</dd></div><div><dt>Approach</dt><dd>Pure-Rust <strong>CRYSTALS-Kyber</strong> \\(NIST FIPS 203\\) that plugs into existing auth flows\\.</dd></div><div><dt>Outcome</dt><dd>Post-quantum key exchange in production-grade Rust, independently validated\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> NIST FIPS 203</p>",
+      "<dl class=pao><div><dt>Matsala</dt><dd>Bankuna na Tier-1 suna ɗauke da fallasa harvest-now-decrypt-later a kowane zaman TLS.</dd></div><div><dt>Hanya</dt><dd>Pure-Rust <strong>CRYSTALS-Kyber</strong> (NIST FIPS 203) da ke haɗawa zuwa hanyoyin tabbatarwa da suke akwai.</dd></div><div><dt>Sakamakon</dt><dd>Musayar makullin post-quantum a cikin Rust na matakin samarwa, wanda aka tabbatar da shi da zaman kansa.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Tasiri</span> NIST FIPS 203</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>AI, MCP and config pipelines run on YAML parsers with C-backed UB and silent spec drift\\.</dd></div><div><dt>Approach</dt><dd>Pure-Rust YAML 1\\.2 across library, CLI, LSP, MCP and WASM — zero unsafe, full spec\\.</dd></div><div><dt>Outcome</dt><dd>YAML pipelines that stop being the supply-chain weak link\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> 406 \\/ 406 spec · 0 unsafe</p>",
+      "<dl class=pao><div><dt>Matsala</dt><dd>Bututun AI, MCP da daidaitawa na gudana akan masu bincike na YAML tare da UB da ke goyan bayan C da kuma sauyawa na sifofin da baya sanar da kowa.</dd></div><div><dt>Hanya</dt><dd>Pure-Rust YAML 1.2 a fadin dakin karatu, CLI, LSP, MCP da WASM — sifili mara aminci, sifofin cikakke.</dd></div><div><dt>Sakamakon</dt><dd>Bututun YAML da suka daina zama mahadar raunin sarkar samar da kayayyaki.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Tasiri</span> Sifofin 406 / 406 · 0 mara aminci</p>"
+    ],
+    [
+      ">Open-source payments, post-quantum security, and applied AI for financial services\\.</p>",
+      ">Biyan kuɗi na buɗaɗɗen tushe, tsaron post-quantum, da AI mai amfani don ayyukan kuɗi.</p>"
+    ],
+    [
+      "<p class=\"feat-eyebrow\">Proof</p>",
+      "<p class=\"feat-eyebrow\">Shaida</p>"
+    ],
+    [
+      ">By the numbers\\.</h2>",
+      ">A cikin lambobi.</h2>"
+    ],
+    [
+      ">(?:Open source for the future of banking and finance\\.|Planning an ISO 20022 or post-quantum migration\\?)</h2>",
+      ">Buɗaɗɗen tushe don makomar banki da kuɗi.</h2>"
+    ],
+    [
+      "(class=\"offer-link\" href=\"[^\"]*\">)Learn more <span",
+      "\\g<1>Ƙarin bayani <span"
+    ]
+  ]
+}

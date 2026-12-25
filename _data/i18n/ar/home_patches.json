@@ -1,0 +1,361 @@
+{
+  "_comment": "Arabic home-page chrome patches — DRAFT pending native review.",
+  "patches": [
+    [
+      ">Authored &amp; maintained<",
+      ">تأليف وصيانة<"
+    ],
+    [
+      ">Authored & maintained<",
+      ">تأليف وصيانة<"
+    ],
+    [
+      ">Securing the future of banking<br>with agentic AI<br>and post-quantum cryptography\\.</h1>",
+      ">تأمين مستقبل الصيرفة<br>بالذكاء الاصطناعي الوكيل<br>والتشفير ما بعد الكمي.</h1>"
+    ],
+    [
+      ">Built for the edge\\. Architected for uncompromising resilience\\. Powering the next generation of global payments\\.</p>",
+      ">مبني للحافة. مهندس لمرونة لا تقبل المساومة. يشغّل الجيل القادم من المدفوعات العالمية.</p>"
+    ],
+    [
+      "id=practice>Open source for the<br>future of finance\\.</h2>",
+      "id=practice>برمجيات مفتوحة المصدر<br>لمستقبل التمويل.</h2>"
+    ],
+    [
+      ">(?:Open source for the future of finance|Open-source foundations for wholesale finance)\\.<",
+      ">برمجيات مفتوحة المصدر لمستقبل التمويل.<"
+    ],
+    [
+      ">A portfolio of Python, Rust and JavaScript libraries I created and maintain\\. Open source, free to use, and applied to wholesale payments, cross-border settlement, financial data and quantum-resistant cryptography\\.<",
+      ">حافظة من مكتبات Python وRust وJavaScript قمتُ بإنشائها وأتولى صيانتها. مفتوحة المصدر، حرة الاستخدام، وموظَّفة في مدفوعات الجملة، والتسوية العابرة للحدود، والبيانات المالية، والتشفير المقاوم للحوسبة الكمومية.<"
+    ],
+    [
+      ">Browse all projects<",
+      ">تصفّح جميع المشاريع<"
+    ],
+    [
+      ">Python · Payments<",
+      ">Python · مدفوعات<"
+    ],
+    [
+      ">Python · Cross-border<",
+      ">Python · عابر للحدود<"
+    ],
+    [
+      ">Python · Finance<",
+      ">Python · تمويل<"
+    ],
+    [
+      ">Rust · Security<",
+      ">Rust · أمن<"
+    ],
+    [
+      ">Rust · Quantum<",
+      ">Rust · كمّي<"
+    ],
+    [
+      ">Rust · YAML<",
+      ">Rust · YAML<"
+    ],
+    [
+      ">Learn about ([A-Za-z0-9 ()_-]+)</a>",
+      ">تعرّف على \\1</a>"
+    ],
+    [
+      "<p>A Python library that automates <strong>ISO 20022 pain\\.001</strong> payment file creation from CSV or SQLite\\.\\s*Built for the global migration from MT/MX to structured messages across SWIFT, SEPA and major schemes\\.</p>",
+      "<p>مكتبة Python تُؤتمت إنشاء ملفات الدفع <strong>ISO 20022 pain.001</strong> انطلاقًا من CSV أو SQLite. مُصمَّمة للترحيل العالمي من MT/MX إلى الرسائل المهيكلة عبر SWIFT وSEPA وأبرز الأنظمة.</p>"
+    ],
+    [
+      "<p>Generate, validate and deliver <strong>ISO 20022 pacs\\.008</strong> FI-to-FI customer credit transfer messages\\.\\s*JSON Schema, XSD validation, IBAN across 75 countries, GDPR/PCI-DSS-compliant PII masking\\.</p>",
+      "<p>توليد رسائل التحويل الائتماني للعملاء بين المؤسسات المالية <strong>ISO 20022 pacs.008</strong> والتحقق منها وتسليمها. JSON Schema، تحقق XSD، IBAN في 75 دولة، إخفاء البيانات الشخصية وفق GDPR/PCI-DSS.</p>"
+    ],
+    [
+      "<p>A finance-grade Python toolkit that turns multi-format bank statements into structured data\\.\\s*Designed for the realities of real-world statement files and the audit demands of regulated environments\\.</p>",
+      "<p>عُدّة أدوات Python بمستوى صناعة التمويل تحوّل كشوف الحسابات المصرفية متعددة الصيغ إلى بيانات مهيكلة. مصمَّمة لواقع ملفات الكشوف الفعلية ولمتطلبات التدقيق في البيئات الخاضعة للتنظيم.</p>"
+    ],
+    [
+      "<p>A Rust library implementing <strong>secure hash and digest algorithms</strong> for password encryption and verification\\.\\s*Designed with a quantum-resistant posture for the post-PQC era of authentication\\.</p>",
+      "<p>مكتبة Rust تُطبّق <strong>خوارزميات تجزئة وملخّص آمنة</strong> لتشفير كلمات المرور والتحقق منها. مُصمَّمة بمنحى مقاوم للحوسبة الكمومية لعصر ما بعد PQC في المصادقة.</p>"
+    ],
+    [
+      "<p>A robust Rust implementation of <strong>CRYSTALS-Kyber</strong>, the NIST FIPS 203 standard for general-purpose post-quantum encryption\\.\\s*The foundation for quantum-resistant payment authentication\\.</p>",
+      "<p>تنفيذ Rust متين لـ <strong>CRYSTALS-Kyber</strong>، معيار NIST FIPS 203 للتشفير ما بعد الكمّي عام الاستخدام. أساس مصادقة المدفوعات المقاومة للحوسبة الكمومية.</p>"
+    ],
+    [
+      "<p>A <strong>pure-Rust YAML 1\\.2 ecosystem</strong>\\. Zero unsafe, 100% spec compliance \\(406 / 406 official suite\\), streaming-first serde, lossless CST and JSON-Schema validation\\.\\s*Library \\+ CLI \\(noyafmt, noyavalidate\\) \\+ LSP \\+ MCP \\+ WASM bindings\\.</p>",
+      "<p><strong>منظومة YAML 1.2 مكتوبة بالكامل بـ Rust</strong>. صفر unsafe، توافق كامل 100% مع المواصفة (406 / 406 من المجموعة الرسمية)، serde يعتمد البث أولًا، CST بلا فقدان، وتحقق JSON-Schema. مكتبة + CLI (noyafmt، noyavalidate) + LSP + MCP + روابط WASM.</p>"
+    ],
+    [
+      "Quantum computing threatens the cryptographic foundations of financial services\\.\\s*Payments, from real-time to cross-border settlement, rely on protections that quantum computing will eventually render obsolete\\.",
+      "تُهدّد الحوسبة الكمومية الأسس التشفيرية للخدمات المالية. فالمدفوعات — من الزمن الحقيقي إلى التسوية العابرة للحدود — ترتكز على وسائل حماية ستجعلها الحوسبة الكمومية في نهاية المطاف عتيقة."
+    ],
+    [
+      ">Quantum-Safe Payments white paper · September 2025 · Read the paper<",
+      ">ورقة بيضاء Quantum-Safe Payments · سبتمبر 2025 · اقرأ الورقة<"
+    ],
+    [
+      ">Read the paper<",
+      ">اقرأ الورقة البيضاء<"
+    ],
+    [
+      ">Quantum-Safe Payments\\.</h2>",
+      ">مدفوعات مقاومة للحوسبة الكمومية.</h2>"
+    ],
+    [
+      ">Quantum-Safe Payments\\.<",
+      ">مدفوعات مقاومة للحوسبة الكمومية.<"
+    ],
+    [
+      ">Industry white paper for the Emerging Payments Association Asia\\.\\s*The structural threat quantum computing poses to payment infrastructure, and the case for coordinated action now\\.<",
+      ">ورقة بيضاء قطاعية لصالح Emerging Payments Association Asia. التهديد البنيوي الذي تُمثّله الحوسبة الكمومية على البنية التحتية للمدفوعات، والحجة المؤيِّدة لتحرّك منسَّق فوريّ.<"
+    ],
+    [
+      ">Why the payments industry must act now\\.<",
+      ">لماذا يتعيّن على قطاع المدفوعات التحرّك الآن.<"
+    ],
+    [
+      ">Regulators are treating harvest-now-decrypt-later as a credible present risk\\. This paper outlines the structural threat and the urgent case for coordinated action across wholesale payment rails\\.</p>",
+      ">باتت الجهات التنظيمية تتعامل مع مبدأ « اجمع الآن وفُكّ الشفرة لاحقًا » بوصفه خطرًا حاضرًا ذا مصداقية. تستعرض هذه الورقة التهديد البنيوي والحجة العاجلة لتحرّك منسَّق عبر قنوات مدفوعات الجملة.</p>"
+    ],
+    [
+      ">Latest<",
+      ">الأحدث<"
+    ],
+    [
+      ">From the desk\\.<",
+      ">من المكتب.<"
+    ],
+    [
+      ">Recent research and writing on quantum-safe cryptography, ISO 20022 migration and the future of wholesale payments\\.<",
+      ">أبحاث وكتابات حديثة حول التشفير المقاوم للحوسبة الكمومية، والترحيل إلى ISO 20022، ومستقبل مدفوعات الجملة.<"
+    ],
+    [
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>لا يحقّ للعملات المستقرة دفع عائد بموجب GENIUS Act. تكشف إيداعات BRSRV وBSTBL الخاصة بـ BlackRock الالتفاف على ذلك: صندوق سوق نقد مرمَّز يعمل جنبًا إلى جنب مع عملة مستقرة منظَّمة لتقديم العائد عبر قناة متاخمة ممتثلة.</p>"
+    ],
+    [
+      "<p class=newsroom-excerpt>Quantum risk has moved from research curiosity to active regulatory mandate\\. With the G7 roadmap published in January 2026 and BIS Project Leap proving feasibility in live payment systems, the board-level question is no longer whether to migrate\\.</p>",
+      "<p class=newsroom-excerpt>انتقل الخطر الكمّي من فضول بحثيّ إلى تفويض تنظيمي فاعل. ومع نشر خارطة طريق G7 في يناير 2026 وإثبات BIS Project Leap الجدوى على أنظمة مدفوعات في الإنتاج، لم يعد السؤال على مستوى مجلس الإدارة هو هل ينبغي الترحيل.</p>"
+    ],
+    [
+      "<p class=newsroom-excerpt>From November 2026, SWIFT CBPR\\+ rejects unstructured postal addresses in cross-border payment messages\\. Six months out, 65% of pacs\\.008 messages still ship non-compliant addresses and 44% of banks remain behind on the remediation programme\\.</p>",
+      "<p class=newsroom-excerpt>اعتبارًا من نوفمبر 2026، يرفض SWIFT CBPR+ العناوين البريدية غير المهيكلة في رسائل المدفوعات العابرة للحدود. على بُعد ستة أشهر، لا تزال 65% من رسائل pacs.008 تُرسَل بعناوين غير ممتثلة، فيما 44% من البنوك متأخرة في برنامج المعالجة.</p>"
+    ],
+    [
+      ">See all articles\\b",
+      ">عرض جميع المقالات"
+    ],
+    [
+      "<p class=feat-eyebrow>Get in touch</p>",
+      "<p class=feat-eyebrow>تواصل معي</p>"
+    ],
+    [
+      ">Unlocking the Future of Banking and Financial Services\\.<br>Discover the latest news from</h2>",
+      ">إطلاق العنان لمستقبل الصيرفة والخدمات المالية.<br>اكتشف أحدث التحليلات من</h2>"
+    ],
+    [
+      "<p class=\\\"feat-sub center\\\">Whether it's wholesale payments strategy, ISO 20022 migration, or quantum-safe cryptography for financial services\\. Happy to talk\\.</p>",
+      "<p class=\"feat-sub center\">سواء تعلّق الأمر باستراتيجية مدفوعات الجملة، أو الترحيل إلى ISO 20022، أو التشفير المقاوم للحوسبة الكمومية للخدمات المالية — يسعدني الحوار.</p>"
+    ],
+    [
+      ">Start a conversation</a>",
+      ">ابدأ محادثة</a>"
+    ],
+    [
+      "<a class=pill href=\"?/articles/index\\.html\"?>Read latest research</a>",
+      "<a class=pill href=\"/ar/articles/index.html\">اقرأ أحدث الأبحاث</a>"
+    ],
+    [
+      "<a class=\"pill(?: ghost)?\" href=\"?/contact/index\\.html\"?>Get in touch</a>",
+      "<a class=\"pill ghost\" href=\"/ar/contact/index.html\">تواصل معي</a>"
+    ],
+    [
+      "href=\"?/papers/index\\.html\"?>Read the paper</a>",
+      "href=\"/ar/publications/index.html\">اقرأ الورقة البيضاء</a>"
+    ],
+    [
+      "href=\"?/2026-05-15[^\"]*\"?>Read the article</a>",
+      "href=\"/ar/2026-05-15-rendement-cache-decryptage-depots-blackrock-brsrv-bstbl-genius-act/index.html\">اقرأ المقال</a>"
+    ],
+    [
+      "<h2 class=ap-foot-title>Writing</h2>",
+      "<h2 class=ap-foot-title>كتابات</h2>"
+    ],
+    [
+      "<h2 class=ap-foot-title>Work</h2>",
+      "<h2 class=ap-foot-title>النشاط</h2>"
+    ],
+    [
+      "<h2 class=ap-foot-title>Reach</h2>",
+      "<h2 class=ap-foot-title>للتواصل</h2>"
+    ],
+    [
+      "<a href=/about/index\\.html>About</a>",
+      "<a href=/ar/a-propos/index.html>نبذة</a>"
+    ],
+    [
+      "<a href=/papers/index\\.html>Papers</a>",
+      "<a href=/ar/publications/index.html>الأوراق</a>"
+    ],
+    [
+      "<a href=/projects/index\\.html>Projects</a>",
+      "<a href=/ar/projets/index.html>المشاريع</a>"
+    ],
+    [
+      "<a href=/playlists/index\\.html>Playlists</a>",
+      "<a href=/ar/playlists/index.html>قوائم التشغيل</a>"
+    ],
+    [
+      "<a href=/contact/index\\.html>Contact</a>",
+      "<a href=/ar/contact/index.html>تواصل</a>"
+    ],
+    [
+      "<a href=/tags/index\\.html>Tags</a>",
+      "<a href=/ar/etiquettes/index.html>الوسوم</a>"
+    ],
+    [
+      "<a href=/articles/index\\.html>Articles</a>",
+      "<a href=/ar/articles/index.html>المقالات</a>"
+    ],
+    [
+      "<a href=/made-with-static-site-generator/index\\.html>Made with Static Site Generator</a>",
+      "<a href=/ar/concu-avec-static-site-generator/index.html>مُنشأ بـ Static Site Generator</a>"
+    ],
+    [
+      "<a href=/accessibility/index\\.html>Accessibility</a>",
+      "<a href=/ar/accessibilite/index.html>إمكانية الوصول</a>"
+    ],
+    [
+      "<a href=/privacy/index\\.html>Privacy</a>",
+      "<a href=/ar/confidentialite/index.html>الخصوصية</a>"
+    ],
+    [
+      "<a href=/terms/index\\.html>Terms</a>",
+      "<a href=/ar/conditions/index.html>الشروط</a>"
+    ],
+    [
+      ">Career<",
+      ">المسيرة المهنية<"
+    ],
+    [
+      ">Where I've worked\\.<",
+      ">المؤسسات التي عملتُ فيها.<"
+    ],
+    [
+      ">Nearly two decades of in-house payments and digital product leadership at HSBC, PayPal, Barclays, Shazam, AKQA, and Virgin Group\\.</p>",
+      ">قرابة عقدين من القيادة الداخلية للمدفوعات والمنتجات الرقمية في HSBC وPayPal وBarclays وShazam وAKQA وVirgin Group.</p>"
+    ],
+    [
+      "alt=\"PayPal logo\"",
+      "alt=\"شعار PayPal\""
+    ],
+    [
+      "alt=\"Barclays logo\"",
+      "alt=\"شعار Barclays\""
+    ],
+    [
+      "alt=\"Shazam logo\"",
+      "alt=\"شعار Shazam\""
+    ],
+    [
+      "alt=\"AKQA logo\"",
+      "alt=\"شعار AKQA\""
+    ],
+    [
+      "alt=\"Virgin logo\"",
+      "alt=\"شعار Virgin\""
+    ],
+    [
+      "alt=\"HSBC logo\"",
+      "alt=\"شعار HSBC\""
+    ],
+    [
+      ">Read more<",
+      ">اقرأ المزيد<"
+    ],
+    [
+      ">Read the article<",
+      "<>اقرأ المقال<"
+    ],
+    [
+      ">Read latest research<",
+      ">اقرأ أحدث الأبحاث<"
+    ],
+    [
+      ">Read full article<",
+      "<>اقرأ المقال كاملًا<"
+    ],
+    [
+      ">Get in touch ›</a>",
+      ">تواصل معي ›</a>"
+    ],
+    [
+      ">Payments · Stablecoins<",
+      ">مدفوعات · عملات مستقرة<"
+    ],
+    [
+      ">Payments · ISO 20022<",
+      ">مدفوعات · ISO 20022<"
+    ],
+    [
+      ">Quantum<",
+      ">كمّي<"
+    ],
+    [
+      ">Quantum · Banking<",
+      ">كمّي · صيرفة<"
+    ],
+    [
+      ">Quantum · Cryptography<",
+      ">كمّي · تشفير<"
+    ],
+    [
+      ">Read the white paper</a>",
+      ">اقرأ الورقة البيضاء</a>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>Hand-authoring <strong>ISO 20022 pain\\.001</strong> is fragile under SEPA and SWIFT cutovers\\.</dd></div><div><dt>Approach</dt><dd>Schema-driven Python that maps CSV or SQLite into validated payment XML\\.</dd></div><div><dt>Outcome</dt><dd>Ops ship pain\\.001 in minutes; the audit trail survives the migration\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> ISO 20022 · SEPA \\+ SWIFT</p>",
+      "<dl class=pao><div><dt>المشكلة</dt><dd>التأليف اليدوي لـ <strong>ISO 20022 pain.001</strong> هش في ظل تحولات SEPA وSWIFT.</dd></div><div><dt>المنهجية</dt><dd>كود Python مدفوع بالمخطط يحوّل CSV أو SQLite إلى XML مدفوعات موثّق.</dd></div><div><dt>النتيجة</dt><dd>تشحن فرق العمليات ملف pain.001 في دقائق، وتصمد مسارات التدقيق عبر عمليات الترحيل.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>الأثر</span> ISO 20022 · SEPA + SWIFT</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>FI-to-FI credit transfers fail audit when XSD, IBAN and PII rules diverge\\.</dd></div><div><dt>Approach</dt><dd>One library: JSON Schema, XSD, IBAN across 75 countries, GDPR-grade masking\\.</dd></div><div><dt>Outcome</dt><dd>Cross-border credit transfers that pass first-time at the regulator\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> 75 countries · IBAN</p>",
+      "<dl class=pao><div><dt>المشكلة</dt><dd>تحويلات الائتمان FI-to-FI تفشل في التدقيق عند تباين قواعد XSD وIBAN وPII.</dd></div><div><dt>المنهجية</dt><dd>مكتبة واحدة: JSON Schema وXSD وIBAN عبر 75 دولة، مع إخفاء بيانات بمستوى GDPR.</dd></div><div><dt>النتيجة</dt><dd>تحويلات ائتمانية عابرة للحدود تجتاز مراجعة الجهة التنظيمية من المرة الأولى.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>الأثر</span> 75 دولة · IBAN</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>Statement formats trap reconciliation teams in manual rekeying\\.</dd></div><div><dt>Approach</dt><dd>One Python toolkit that normalises multi-format statements with audit-grade lineage\\.</dd></div><div><dt>Outcome</dt><dd>Reconciliation runs without bespoke per-bank glue code\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> Multi-format · Audit-grade</p>",
+      "<dl class=pao><div><dt>المشكلة</dt><dd>صيغ الكشوفات تُبقي فرق التسوية رهينة إعادة الإدخال اليدوي.</dd></div><div><dt>المنهجية</dt><dd>مجموعة أدوات Python واحدة تُوحّد كشوفات متعددة الصيغ مع سلسلة بيانات استرداد بمستوى المراجعة.</dd></div><div><dt>النتيجة</dt><dd>تعمل عمليات التسوية دون حاجة إلى كود رابط مخصص لكل بنك.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>الأثر</span> متعدد الصيغ · مستوى المراجعة</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>Pre-PQC hashing libraries leave credential stores quantum-exposed\\.</dd></div><div><dt>Approach</dt><dd>Memory-safe Rust hash and digest library with a post-quantum posture\\.</dd></div><div><dt>Outcome</dt><dd>Drop-in secure hashing for services planning PQC migration\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> Memory-safe · Rust</p>",
+      "<dl class=pao><div><dt>المشكلة</dt><dd>مكتبات التجزئة السابقة لـ PQC تُبقي مخازن بيانات الاعتماد مكشوفة أمام الحوسبة الكمومية.</dd></div><div><dt>المنهجية</dt><dd>مكتبة تجزئة وملخصات Rust آمنة في الذاكرة بتوجه post-quantum.</dd></div><div><dt>النتيجة</dt><dd>تجزئة آمنة جاهزة للتطبيق مباشرةً للخدمات المخططة للترحيل نحو PQC.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>الأثر</span> آمنة في الذاكرة · Rust</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>Tier-1 banks carry harvest-now-decrypt-later exposure on every TLS session\\.</dd></div><div><dt>Approach</dt><dd>Pure-Rust <strong>CRYSTALS-Kyber</strong> \\(NIST FIPS 203\\) that plugs into existing auth flows\\.</dd></div><div><dt>Outcome</dt><dd>Post-quantum key exchange in production-grade Rust, independently validated\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> NIST FIPS 203</p>",
+      "<dl class=pao><div><dt>المشكلة</dt><dd>تتحمل بنوك Tier-1 تعرضاً لنهج harvest-now-decrypt-later على كل جلسة TLS.</dd></div><div><dt>المنهجية</dt><dd>تطبيق Rust خالص لـ <strong>CRYSTALS-Kyber</strong> (NIST FIPS 203) يندمج في تدفقات المصادقة القائمة.</dd></div><div><dt>النتيجة</dt><dd>تبادل مفاتيح post-quantum في بيئة Rust جاهزة للإنتاج، تم التحقق منها باستقلالية.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>الأثر</span> NIST FIPS 203</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>AI, MCP and config pipelines run on YAML parsers with C-backed UB and silent spec drift\\.</dd></div><div><dt>Approach</dt><dd>Pure-Rust YAML 1\\.2 across library, CLI, LSP, MCP and WASM — zero unsafe, full spec\\.</dd></div><div><dt>Outcome</dt><dd>YAML pipelines that stop being the supply-chain weak link\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> 406 \\/ 406 spec · 0 unsafe</p>",
+      "<dl class=pao><div><dt>المشكلة</dt><dd>تعمل مسارات AI وMCP والإعداد على محللات YAML ذات UB مدعوم بـ C وانجراف صامت عن المواصفة.</dd></div><div><dt>المنهجية</dt><dd>YAML 1.2 بـ Rust خالص عبر المكتبة وCLI وLSP وMCP وWASM — صفر unsafe، تغطية كاملة للمواصفة.</dd></div><div><dt>النتيجة</dt><dd>مسارات YAML تتوقف عن كونها الحلقة الضعيفة في سلسلة توريد البرمجيات.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>الأثر</span> 406 / 406 مواصفة · 0 unsafe</p>"
+    ],
+    [
+      ">Open-source payments, post-quantum security, and applied AI for financial services\\.</p>",
+      ">مدفوعات مفتوحة المصدر، وأمان ما بعد الكمّي، وذكاء اصطناعي تطبيقي للخدمات المالية.</p>"
+    ],
+    [
+      "<p class=\"feat-eyebrow\">Proof</p>",
+      "<p class=\"feat-eyebrow\">دليل</p>"
+    ],
+    [
+      ">By the numbers\\.</h2>",
+      ">بالأرقام.</h2>"
+    ],
+    [
+      ">(?:Open source for the future of banking and finance\\.|Planning an ISO 20022 or post-quantum migration\\?)</h2>",
+      ">برمجيات مفتوحة المصدر لمستقبل الصيرفة والتمويل.</h2>"
+    ],
+    [
+      "(class=\"offer-link\" href=\"[^\"]*\">)Learn more <span",
+      "\\g<1>اعرف المزيد <span"
+    ]
+  ]
+}

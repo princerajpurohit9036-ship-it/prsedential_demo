@@ -1,0 +1,361 @@
+{
+  "_comment": "Thai home patches — DRAFT pending native review.",
+  "patches": [
+    [
+      ">Authored &amp; maintained<",
+      ">สร้างและดูแล<"
+    ],
+    [
+      ">Authored & maintained<",
+      ">สร้างและดูแล<"
+    ],
+    [
+      ">Securing the future of banking<br>with agentic AI<br>and post-quantum cryptography\\.</h1>",
+      ">ปกป้องอนาคตของธนาคาร<br>ด้วย AI แบบเอเจนต์<br>และการเข้ารหัสหลังควอนตัม</h1>"
+    ],
+    [
+      ">Built for the edge\\. Architected for uncompromising resilience\\. Powering the next generation of global payments\\.</p>",
+      ">สร้างมาเพื่อ edge ออกแบบเพื่อความยืดหยุ่นที่ไม่ประนีประนอม ขับเคลื่อนการชำระเงินทั่วโลกในยุคถัดไป</p>"
+    ],
+    [
+      "id=practice>Open source for the<br>future of finance\\.</h2>",
+      "id=practice>โอเพนซอร์สเพื่อ<br>อนาคตของการเงิน</h2>"
+    ],
+    [
+      ">(?:Open source for the future of finance|Open-source foundations for wholesale finance)\\.<",
+      ">โอเพนซอร์สเพื่ออนาคตของการเงิน<"
+    ],
+    [
+      ">A portfolio of Python, Rust and JavaScript libraries I created and maintain\\. Open source, free to use, and applied to wholesale payments, cross-border settlement, financial data and quantum-resistant cryptography\\.<",
+      ">พอร์ตโฟลิโอของไลบรารี Python, Rust และ JavaScript ที่ฉันสร้างและดูแล โอเพนซอร์ส ใช้งานฟรี ประยุกต์ใช้กับการชำระเงินขายส่ง การชำระข้ามพรมแดน ข้อมูลทางการเงิน และการเข้ารหัสที่ทนต่อควอนตัม<"
+    ],
+    [
+      ">Browse all projects<",
+      ">Ver todos los khrong-kan<"
+    ],
+    [
+      ">Python · Payments<",
+      ">Python · Pagos<"
+    ],
+    [
+      ">Python · Cross-border<",
+      ">Python · Transfronterizo<"
+    ],
+    [
+      ">Python · Finance<",
+      ">Python · Finanzas<"
+    ],
+    [
+      ">Rust · Security<",
+      ">Rust · Seguridad<"
+    ],
+    [
+      ">Rust · Quantum<",
+      ">Rust · ควอนตัม<"
+    ],
+    [
+      ">Rust · YAML<",
+      ">Rust · YAML<"
+    ],
+    [
+      ">Learn about ([A-Za-z0-9 ()_-]+)</a>",
+      ">ข้อมูลเพิ่มเติมเกี่ยวกับ \\1</a>"
+    ],
+    [
+      "<p>A Python library that automates <strong>ISO 20022 pain\\.001</strong> payment file creation from CSV or SQLite\\.\\s*Built for the global migration from MT/MX to structured messages across SWIFT, SEPA and major schemes\\.</p>",
+      "<p>ไลบรารี Python ที่ทำให้การสร้างไฟล์การชำระเงิน <strong>ISO 20022 pain.001</strong> จาก CSV หรือ SQLite เป็นอัตโนมัติ ออกแบบมาเพื่อการย้ายจาก MT/MX ไปสู่ข้อความที่มีโครงสร้างใน SWIFT, SEPA และระบบหลัก</p>"
+    ],
+    [
+      "<p>Generate, validate and deliver <strong>ISO 20022 pacs\\.008</strong> FI-to-FI customer credit transfer messages\\.\\s*JSON Schema, XSD validation, IBAN across 75 countries, GDPR/PCI-DSS-compliant PII masking\\.</p>",
+      "<p>สร้าง ตรวจสอบ และส่งข้อความ <strong>ISO 20022 pacs.008</strong> สำหรับการโอนระหว่างสถาบันการเงิน JSON Schema, การตรวจสอบ XSD, IBAN ใน 75 ประเทศ, การปกปิดข้อมูลส่วนบุคคลตาม GDPR/PCI-DSS</p>"
+    ],
+    [
+      "<p>A finance-grade Python toolkit that turns multi-format bank statements into structured data\\.\\s*Designed for the realities of real-world statement files and the audit demands of regulated environments\\.</p>",
+      "<p>ชุดเครื่องมือ Python คุณภาพการเงินที่แปลงใบแจ้งยอดธนาคารหลายรูปแบบเป็นข้อมูลที่มีโครงสร้าง ออกแบบมาสำหรับไฟล์ใบแจ้งยอดในโลกจริงและข้อกำหนดการตรวจสอบของสภาพแวดล้อมที่กำกับดูแล</p>"
+    ],
+    [
+      "<p>A Rust library implementing <strong>secure hash and digest algorithms</strong> for password encryption and verification\\.\\s*Designed with a quantum-resistant posture for the post-PQC era of authentication\\.</p>",
+      "<p>ไลบรารี Rust ที่ใช้ <strong>อัลกอริทึม hash และ digest ที่ปลอดภัย</strong> สำหรับการเข้ารหัสและตรวจสอบรหัสผ่าน ออกแบบให้ทนต่อควอนตัมสำหรับยุคหลัง PQC ของการตรวจสอบสิทธิ์</p>"
+    ],
+    [
+      "<p>A robust Rust implementation of <strong>CRYSTALS-Kyber</strong>, the NIST FIPS 203 standard for general-purpose post-quantum encryption\\.\\s*The foundation for quantum-resistant payment authentication\\.</p>",
+      "<p>การใช้งาน Rust ที่แข็งแกร่งของ <strong>CRYSTALS-Kyber</strong> มาตรฐาน NIST FIPS 203 สำหรับการเข้ารหัสหลังควอนตัมทั่วไป รากฐานของการตรวจสอบสิทธิ์การชำระเงินที่ทนต่อควอนตัม</p>"
+    ],
+    [
+      "<p>A <strong>pure-Rust YAML 1\\.2 ecosystem</strong>\\. Zero unsafe, 100% spec compliance \\(406 / 406 official suite\\), streaming-first serde, lossless CST and JSON-Schema validation\\.\\s*Library \\+ CLI \\(noyafmt, noyavalidate\\) \\+ LSP \\+ MCP \\+ WASM bindings\\.</p>",
+      "<p><strong>ระบบนิเวศ YAML 1.2 ใน Rust 100%</strong> ไม่มี unsafe สอดคล้องกับสเปก 100% (406 / 406 ของชุดทดสอบทางการ), serde แบบ streaming-first, CST แบบไม่สูญเสีย และการตรวจสอบ JSON-Schema ไลบรารี + CLI (noyafmt, noyavalidate) + LSP + MCP + bindings WASM</p>"
+    ],
+    [
+      "Quantum computing threatens the cryptographic foundations of financial services\\.\\s*Payments, from real-time to cross-border settlement, rely on protections that quantum computing will eventually render obsolete\\.",
+      "การคำนวณควอนตัมคุกคามรากฐานการเข้ารหัสของบริการการเงิน การชำระเงิน ตั้งแต่เรียลไทม์จนถึงการชำระข้ามพรมแดน ขึ้นอยู่กับการป้องกันที่การคำนวณควอนตัมจะทำให้ล้าสมัยในที่สุด"
+    ],
+    [
+      ">Quantum-Safe Payments white paper · September 2025 · Read the paper<",
+      ">เอกสารวิจัย Quantum-Safe Payments · กันยายน 2025 · อ่านเอกสาร<"
+    ],
+    [
+      ">Read the paper<",
+      ">อ่านเอกสารวิจัย<"
+    ],
+    [
+      ">Quantum-Safe Payments\\.</h2>",
+      ">การชำระเงินที่ทนต่อควอนตัม</h2>"
+    ],
+    [
+      ">Quantum-Safe Payments\\.<",
+      ">การชำระเงินที่ทนต่อควอนตัม<"
+    ],
+    [
+      ">Industry white paper for the Emerging Payments Association Asia\\.\\s*The structural threat quantum computing poses to payment infrastructure, and the case for coordinated action now\\.<",
+      ">เอกสารวิจัยภาคอุตสาหกรรมสำหรับ Emerging Payments Association Asia ภัยคุกคามเชิงโครงสร้างที่การคำนวณควอนตัมก่อขึ้นต่อโครงสร้างพื้นฐานการชำระเงิน และเหตุผลในการดำเนินการประสานงานในขณะนี้<"
+    ],
+    [
+      ">Why the payments industry must act now\\.<",
+      ">เหตุใดอุตสาหกรรมการชำระเงินจึงต้องดำเนินการเดี๋ยวนี้<"
+    ],
+    [
+      ">Regulators are treating harvest-now-decrypt-later as a credible present risk\\. This paper outlines the structural threat and the urgent case for coordinated action across wholesale payment rails\\.</p>",
+      ">หน่วยกำกับดูแลถือว่า \"เก็บเดี๋ยวนี้ ถอดรหัสภายหลัง\" เป็นความเสี่ยงในปัจจุบันที่น่าเชื่อถือ เอกสารนี้แสดงให้เห็นถึงภัยคุกคามเชิงโครงสร้างและความจำเป็นเร่งด่วนในการดำเนินการประสานงานบนรางการชำระเงินขายส่ง</p>"
+    ],
+    [
+      ">Latest<",
+      ">ล่าสุด<"
+    ],
+    [
+      ">From the desk\\.<",
+      ">จากโต๊ะทำงาน<"
+    ],
+    [
+      ">Recent research and writing on quantum-safe cryptography, ISO 20022 migration and the future of wholesale payments\\.<",
+      ">งานวิจัยและงานเขียนล่าสุดเกี่ยวกับการเข้ารหัสที่ทนต่อควอนตัม การย้าย ISO 20022 และอนาคตของการชำระเงินขายส่ง<"
+    ],
+    [
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>Stablecoin ไม่สามารถจ่ายผลตอบแทนตาม GENIUS Act ได้ การลงทะเบียน BRSRV และ BSTBL ของ BlackRock แสดงให้เห็นทางอ้อม: กองทุนตลาดเงินแบบโทเค็นที่ทำงานควบคู่ไปกับ stablecoin ที่อยู่ภายใต้การกำกับดูแลเพื่อมอบผลตอบแทนผ่านรางที่อยู่ติดกันและเป็นไปตามข้อกำหนด</p>"
+    ],
+    [
+      "<p class=newsroom-excerpt>Quantum risk has moved from research curiosity to active regulatory mandate\\. With the G7 roadmap published in January 2026 and BIS Project Leap proving feasibility in live payment systems, the board-level question is no longer whether to migrate\\.</p>",
+      "<p class=newsroom-excerpt>El riesgo cuántico ha pasado de curiosidad investigadora a mandato regulatorio activo. Con la hoja de ruta del G7 publicada en มกราคม de 2026 y el BIS Project Leap demostrando viabilidad en sishua-kho de pago en producción, la pregunta en el consejo ya no es si migrar.</p>"
+    ],
+    [
+      "<p class=newsroom-excerpt>From November 2026, SWIFT CBPR\\+ rejects unstructured postal addresses in cross-border payment messages\\. Six months out, 65% of pacs\\.008 messages still ship non-compliant addresses and 44% of banks remain behind on the remediation programme\\.</p>",
+      "<p class=newsroom-excerpt>ตั้งแต่เดือนพฤศจิกายน 2026 SWIFT CBPR+ จะปฏิเสธที่อยู่ไปรษณีย์แบบไม่มีโครงสร้างในข้อความการชำระเงินข้ามพรมแดน หกเดือนข้างหน้า 65% ของข้อความ pacs.008 ยังคงส่งที่อยู่ที่ไม่สอดคล้อง และ 44% ของธนาคารยังคงล้าหลังในโครงการแก้ไข</p>"
+    ],
+    [
+      ">See all articles\\b",
+      ">ดูบทความทั้งหมด"
+    ],
+    [
+      "<p class=feat-eyebrow>Get in touch</p>",
+      "<p class=feat-eyebrow>ติดต่อ</p>"
+    ],
+    [
+      ">Unlocking the Future of Banking and Financial Services\\.<br>Discover the latest news from</h2>",
+      ">ปลดล็อกอนาคตของธนาคารและบริการการเงิน<br>ค้นพบการวิเคราะห์ล่าสุดจาก</h2>"
+    ],
+    [
+      "<p class=\\\"feat-sub center\\\">Whether it's wholesale payments strategy, ISO 20022 migration, or quantum-safe cryptography for financial services\\. Happy to talk\\.</p>",
+      "<p class=\"feat-sub center\">กลยุทธ์การชำระเงินขายส่ง การย้าย ISO 20022 หรือการเข้ารหัสที่ทนต่อควอนตัมสำหรับบริการการเงิน: ยินดีที่จะพูดคุย</p>"
+    ],
+    [
+      ">Start a conversation</a>",
+      ">เริ่มสนทนา</a>"
+    ],
+    [
+      "<a class=pill href=\"?/articles/index\\.html\"?>Read latest research</a>",
+      "<a class=pill href=\"/th/bot-khwam/index.html\">อ่านงานวิจัยล่าสุด</a>"
+    ],
+    [
+      "<a class=\"pill(?: ghost)?\" href=\"?/contact/index\\.html\"?>Get in touch</a>",
+      "<a class=\"pill ghost\" href=\"/th/tit-to/index.html\">ติดต่อ</a>"
+    ],
+    [
+      "href=\"?/papers/index\\.html\"?>Read the paper</a>",
+      "href=\"/th/ngan-wichai/index.html\">อ่านเอกสารวิจัย</a>"
+    ],
+    [
+      "href=\"?/2026-05-15[^\"]*\"?>Read the article</a>",
+      "href=\"/th/2026-05-15-phon-tobthaen-son-blackrock-brsrv-bstbl-genius-act/index.html\">อ่านบทความ</a>"
+    ],
+    [
+      "<h2 class=ap-foot-title>Writing</h2>",
+      "<h2 class=ap-foot-title>งานวิจัย</h2>"
+    ],
+    [
+      "<h2 class=ap-foot-title>Work</h2>",
+      "<h2 class=ap-foot-title>Actividad</h2>"
+    ],
+    [
+      "<h2 class=ap-foot-title>Reach</h2>",
+      "<h2 class=ap-foot-title>ติดต่อ</h2>"
+    ],
+    [
+      "<a href=/about/index\\.html>About</a>",
+      "<a href=/th/nueng-rao/index.html>เกี่ยวกับเรา</a>"
+    ],
+    [
+      "<a href=/papers/index\\.html>Papers</a>",
+      "<a href=/th/ngan-wichai/index.html>งานวิจัย</a>"
+    ],
+    [
+      "<a href=/projects/index\\.html>Projects</a>",
+      "<a href=/th/khrong-kan/index.html>โครงการ</a>"
+    ],
+    [
+      "<a href=/playlists/index\\.html>Playlists</a>",
+      "<a href=/th/rai-kan-len/index.html>Playlists</a>"
+    ],
+    [
+      "<a href=/contact/index\\.html>Contact</a>",
+      "<a href=/th/tit-to/index.html>ติดต่อ</a>"
+    ],
+    [
+      "<a href=/tags/index\\.html>Tags</a>",
+      "<a href=/th/thaek/index.html>แท็ก</a>"
+    ],
+    [
+      "<a href=/articles/index\\.html>Articles</a>",
+      "<a href=/th/bot-khwam/index.html>บทความ</a>"
+    ],
+    [
+      "<a href=/made-with-static-site-generator/index\\.html>Made with Static Site Generator</a>",
+      "<a href=/th/sang-duai-static-site-generator/index.html>สร้างด้วย Static Site Generator</a>"
+    ],
+    [
+      "<a href=/accessibility/index\\.html>Accessibility</a>",
+      "<a href=/th/kan-khao-thueng/index.html>การเข้าถึง</a>"
+    ],
+    [
+      "<a href=/privacy/index\\.html>Privacy</a>",
+      "<a href=/th/khwam-pen-suan-tua/index.html>ความเป็นส่วนตัว</a>"
+    ],
+    [
+      "<a href=/terms/index\\.html>Terms</a>",
+      "<a href=/th/khu-bangkhab/index.html>เงื่อนไข</a>"
+    ],
+    [
+      ">Career<",
+      ">เส้นทางอาชีพ<"
+    ],
+    [
+      ">Where I've worked\\.<",
+      ">องค์กรที่ฉันเคยร่วมงาน<"
+    ],
+    [
+      ">Nearly two decades of in-house payments and digital product leadership at HSBC, PayPal, Barclays, Shazam, AKQA, and Virgin Group\\.</p>",
+      ">เกือบสองทศวรรษของการเป็นผู้นำภายในองค์กรด้านระบบการชำระเงินและผลิตภัณฑ์ดิจิทัลที่ HSBC, PayPal, Barclays, Shazam, AKQA และ Virgin Group</p>"
+    ],
+    [
+      "alt=\"PayPal logo\"",
+      "alt=\"โลโก้ PayPal\""
+    ],
+    [
+      "alt=\"Barclays logo\"",
+      "alt=\"โลโก้ Barclays\""
+    ],
+    [
+      "alt=\"Shazam logo\"",
+      "alt=\"โลโก้ Shazam\""
+    ],
+    [
+      "alt=\"AKQA logo\"",
+      "alt=\"โลโก้ AKQA\""
+    ],
+    [
+      "alt=\"Virgin logo\"",
+      "alt=\"โลโก้ Virgin\""
+    ],
+    [
+      "alt=\"HSBC logo\"",
+      "alt=\"โลโก้ HSBC\""
+    ],
+    [
+      ">Read more<",
+      ">อ่านเพิ่มเติม<"
+    ],
+    [
+      ">Read the article<",
+      "<>อ่านบทความ<"
+    ],
+    [
+      ">Read latest research<",
+      ">อ่านงานวิจัยล่าสุด<"
+    ],
+    [
+      ">Read full article<",
+      "<>อ่านบทความเต็ม<"
+    ],
+    [
+      ">Get in touch ›</a>",
+      ">ติดต่อ ›</a>"
+    ],
+    [
+      ">Payments · Stablecoins<",
+      ">การชำระเงิน · Stablecoin<"
+    ],
+    [
+      ">Payments · ISO 20022<",
+      ">การชำระเงิน · ISO 20022<"
+    ],
+    [
+      ">Quantum<",
+      ">ควอนตัม<"
+    ],
+    [
+      ">Quantum · Banking<",
+      ">ควอนตัม · ธนาคาร<"
+    ],
+    [
+      ">Quantum · Cryptography<",
+      ">ควอนตัม · การเข้ารหัส<"
+    ],
+    [
+      ">Read the white paper</a>",
+      ">อ่านเอกสารวิจัย</a>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>Hand-authoring <strong>ISO 20022 pain\\.001</strong> is fragile under SEPA and SWIFT cutovers\\.</dd></div><div><dt>Approach</dt><dd>Schema-driven Python that maps CSV or SQLite into validated payment XML\\.</dd></div><div><dt>Outcome</dt><dd>Ops ship pain\\.001 in minutes; the audit trail survives the migration\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> ISO 20022 · SEPA \\+ SWIFT</p>",
+      "<dl class=pao><div><dt>ปัญหา</dt><dd>การสร้าง <strong>ISO 20022 pain.001</strong> ด้วยมือนั้นเปราะบาง โดยเฉพาะในช่วงการเปลี่ยนผ่าน SEPA และ SWIFT</dd></div><div><dt>แนวทาง</dt><dd>Python ที่ขับเคลื่อนด้วย Schema แปลง CSV หรือ SQLite ให้เป็น payment XML ที่ผ่านการตรวจสอบแล้ว</dd></div><div><dt>ผลลัพธ์</dt><dd>ทีม Ops ส่ง pain.001 ได้ภายในไม่กี่นาที พร้อม audit trail ที่คงทนตลอดการย้ายระบบ</dd></div></dl><p class=proj-metric><span class=proj-metric-label>ผลกระทบ</span> ISO 20022 · SEPA + SWIFT</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>FI-to-FI credit transfers fail audit when XSD, IBAN and PII rules diverge\\.</dd></div><div><dt>Approach</dt><dd>One library: JSON Schema, XSD, IBAN across 75 countries, GDPR-grade masking\\.</dd></div><div><dt>Outcome</dt><dd>Cross-border credit transfers that pass first-time at the regulator\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> 75 countries · IBAN</p>",
+      "<dl class=pao><div><dt>ปัญหา</dt><dd>การโอนเครดิต FI-to-FI ล้มเหลวในการตรวจสอบเมื่อกฎ XSD, IBAN และ PII ไม่สอดคล้องกัน</dd></div><div><dt>แนวทาง</dt><dd>ไลบรารีเดียว: JSON Schema, XSD, IBAN ครอบคลุม 75 ประเทศ พร้อมการปิดบังข้อมูลระดับ GDPR</dd></div><div><dt>ผลลัพธ์</dt><dd>การโอนเครดิตข้ามพรมแดนผ่านการตรวจสอบของหน่วยงานกำกับดูแลในครั้งแรก</dd></div></dl><p class=proj-metric><span class=proj-metric-label>ผลกระทบ</span> 75 ประเทศ · IBAN</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>Statement formats trap reconciliation teams in manual rekeying\\.</dd></div><div><dt>Approach</dt><dd>One Python toolkit that normalises multi-format statements with audit-grade lineage\\.</dd></div><div><dt>Outcome</dt><dd>Reconciliation runs without bespoke per-bank glue code\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> Multi-format · Audit-grade</p>",
+      "<dl class=pao><div><dt>ปัญหา</dt><dd>รูปแบบ Statement ทำให้ทีมกระทบยอดติดอยู่กับการป้อนข้อมูลซ้ำด้วยมือ</dd></div><div><dt>แนวทาง</dt><dd>Python toolkit เดียวที่ทำให้ Statement หลายรูปแบบเป็นมาตรฐาน พร้อม lineage ระดับ audit</dd></div><div><dt>ผลลัพธ์</dt><dd>การกระทบยอดทำงานได้โดยไม่ต้องเขียน glue code เฉพาะสำหรับแต่ละธนาคาร</dd></div></dl><p class=proj-metric><span class=proj-metric-label>ผลกระทบ</span> หลายรูปแบบ · ระดับ Audit</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>Pre-PQC hashing libraries leave credential stores quantum-exposed\\.</dd></div><div><dt>Approach</dt><dd>Memory-safe Rust hash and digest library with a post-quantum posture\\.</dd></div><div><dt>Outcome</dt><dd>Drop-in secure hashing for services planning PQC migration\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> Memory-safe · Rust</p>",
+      "<dl class=pao><div><dt>ปัญหา</dt><dd>ไลบรารี hashing แบบ Pre-PQC ทำให้ credential store เปิดรับความเสี่ยงจากคอมพิวเตอร์ควอนตัม</dd></div><div><dt>แนวทาง</dt><dd>ไลบรารี hash และ digest ของ Rust ที่ปลอดภัยด้านหน่วยความจำ พร้อมท่าทีรองรับ post-quantum</dd></div><div><dt>ผลลัพธ์</dt><dd>ระบบ hashing ที่ปลอดภัยแบบ drop-in สำหรับบริการที่วางแผน PQC migration</dd></div></dl><p class=proj-metric><span class=proj-metric-label>ผลกระทบ</span> ปลอดภัยด้านหน่วยความจำ · Rust</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>Tier-1 banks carry harvest-now-decrypt-later exposure on every TLS session\\.</dd></div><div><dt>Approach</dt><dd>Pure-Rust <strong>CRYSTALS-Kyber</strong> \\(NIST FIPS 203\\) that plugs into existing auth flows\\.</dd></div><div><dt>Outcome</dt><dd>Post-quantum key exchange in production-grade Rust, independently validated\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> NIST FIPS 203</p>",
+      "<dl class=pao><div><dt>ปัญหา</dt><dd>ธนาคาร Tier-1 แบกรับความเสี่ยง harvest-now-decrypt-later ในทุก TLS session</dd></div><div><dt>แนวทาง</dt><dd>Pure-Rust <strong>CRYSTALS-Kyber</strong> (NIST FIPS 203) ที่เชื่อมต่อกับ auth flow ที่มีอยู่ได้โดยตรง</dd></div><div><dt>ผลลัพธ์</dt><dd>การแลกเปลี่ยนคีย์แบบ post-quantum ใน Rust ระดับ production ที่ผ่านการตรวจสอบอิสระแล้ว</dd></div></dl><p class=proj-metric><span class=proj-metric-label>ผลกระทบ</span> NIST FIPS 203</p>"
+    ],
+    [
+      "<dl class=pao><div><dt>Problem</dt><dd>AI, MCP and config pipelines run on YAML parsers with C-backed UB and silent spec drift\\.</dd></div><div><dt>Approach</dt><dd>Pure-Rust YAML 1\\.2 across library, CLI, LSP, MCP and WASM — zero unsafe, full spec\\.</dd></div><div><dt>Outcome</dt><dd>YAML pipelines that stop being the supply-chain weak link\\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> 406 \\/ 406 spec · 0 unsafe</p>",
+      "<dl class=pao><div><dt>ปัญหา</dt><dd>Pipeline ของ AI, MCP และ config ทำงานบน YAML parser ที่มี UB รองรับด้วย C และมีการเบี่ยงเบนจาก spec แบบเงียบๆ</dd></div><div><dt>แนวทาง</dt><dd>Pure-Rust YAML 1.2 ครอบคลุม library, CLI, LSP, MCP และ WASM — ไม่มี unsafe เลย รองรับ spec ครบถ้วน</dd></div><div><dt>ผลลัพธ์</dt><dd>YAML pipeline ที่ไม่ใช่จุดอ่อนของ supply chain อีกต่อไป</dd></div></dl><p class=proj-metric><span class=proj-metric-label>ผลกระทบ</span> 406 / 406 spec · 0 unsafe</p>"
+    ],
+    [
+      ">Open-source payments, post-quantum security, and applied AI for financial services\\.</p>",
+      ">การชำระเงินโอเพนซอร์ส ความปลอดภัยหลังควอนตัม และ AI ประยุกต์สำหรับบริการทางการเงิน</p>"
+    ],
+    [
+      "<p class=\"feat-eyebrow\">Proof</p>",
+      "<p class=\"feat-eyebrow\">หลักฐาน</p>"
+    ],
+    [
+      ">By the numbers\\.</h2>",
+      ">ในเชิงตัวเลข</h2>"
+    ],
+    [
+      ">(?:Open source for the future of banking and finance\\.|Planning an ISO 20022 or post-quantum migration\\?)</h2>",
+      ">โอเพนซอร์สเพื่ออนาคตของการธนาคารและการเงิน</h2>"
+    ],
+    [
+      "(class=\"offer-link\" href=\"[^\"]*\">)Learn more <span",
+      "\\g<1>ดูข้อมูลเพิ่มเติม <span"
+    ]
+  ]
+}

@@ -1,0 +1,80 @@
+name: Lighthouse CI
+
+on:
+  schedule:
+    # Sundays at 03:00 UTC
+    - cron: "0 3 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  # Single source of truth for the ssg pin: the cache key and the install
+  # both read it, so they cannot drift apart. ADR-0002.
+  #
+  # Tracks the newest stable ssg. build.sh passes --no-tag-pages,
+  # which needs >= 0.0.52 — a pin below that fails with
+  # "unexpected argument". Resolution and the version assertion live
+  # in .github/actions/setup-ssg so every workflow agrees.
+  SSG_VERSION: "latest"
+
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Setup Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: 'pip'
+
+      - name: Install Python build deps
+        run: pip install --quiet --require-hashes -r requirements.lock
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v6
+        with:
+          node-version: "22"
+
+      - name: Install Lighthouse CI
+        # Hash-pinned via .github/ci-tools/lighthouse/package-lock.json (npm ci,
+        # OpenSSF Scorecard Pinned-Dependencies; version is ADR-0002).
+        run: |
+          npm ci --prefix .github/ci-tools/lighthouse
+          echo "$PWD/.github/ci-tools/lighthouse/node_modules/.bin" >> "$GITHUB_PATH"
+
+      - name: Cache cargo registry + git + ssg
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            ~/.cargo/bin
+          key: ${{ runner.os }}-cargo-${{ hashFiles('**/Cargo.lock') }}-ssg-${{ env.SSG_VERSION }}
+
+      - name: Add cargo bin to PATH
+        run: echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
+
+      - name: Install Static Site Generator (ssg)
+        uses: ./.github/actions/setup-ssg
+        with:
+          version: ${{ env.SSG_VERSION }}
+
+      - name: Build site
+        run: ./build.sh
+
+      - name: Run Lighthouse CI
+        run: lhci autorun
+        env:
+          LHCI_GITHUB_APP_TOKEN: ${{ secrets.LHCI_GITHUB_APP_TOKEN }}
+
+      - name: Upload Lighthouse reports as artifact
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: lighthouse-${{ github.run_id }}
+          path: .lighthouseci/
+          retention-days: 30

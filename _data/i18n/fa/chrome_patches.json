@@ -1,0 +1,392 @@
+{
+  "patches": [
+    [
+      "aria-label=\"Newsletter signup\"",
+      "aria-label=\"ثبت‌نام در خبرنامه\""
+    ],
+    [
+      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum، یادداشت‌های پژوهشی دربارهٔ پرداخت‌ها، هوش مصنوعی و رمزنگاری پساکوانتومی. بدون هرزنامه."
+    ],
+    [
+      "placeholder=\"?you@bank\\.com\"?",
+      "placeholder=\"shoma@bank.ir\""
+    ],
+    [
+      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
+      "value=\"ثبت‌نام خبرنامه، sebastienrousseau.com\""
+    ],
+    [
+      ">Subscribe</button>",
+      ">ثبت‌نام</button>"
+    ],
+    [
+      ">Skip to main content</a>",
+      ">پرش به محتوای اصلی</a>"
+    ],
+    [
+      "aria-label=\"Toggle navigation\"",
+      "aria-label=\"تغییر وضعیت ناوبری\""
+    ],
+    [
+      "title=\"Toggle navigation\"",
+      "title=\"تغییر وضعیت ناوبری\""
+    ],
+    [
+      "aria-label=\"?Primary\"?(?=[\\s>])",
+      "aria-label=\"ناوبری اصلی\""
+    ],
+    [
+      "aria-label=\"Switch to dark theme\"",
+      "aria-label=\"فعال‌سازی پوستهٔ تیره\""
+    ],
+    [
+      "aria-label=\"Switch to light theme\"",
+      "aria-label=\"فعال‌سازی پوستهٔ روشن\""
+    ],
+    [
+      "title=\"Switch theme\"",
+      "title=\"تغییر پوسته\""
+    ],
+    [
+      "aria-label=\"Search \\(Cmd or Ctrl \\+ K\\)\"",
+      "aria-label=\"جستجو (Cmd یا Ctrl + K)\""
+    ],
+    [
+      "title=\"Search \\(⌘K\\)\"",
+      "title=\"جستجو (⌘K)\""
+    ],
+    [
+      "aria-label=\"Get in touch\"",
+      "aria-label=\"تماس با من\""
+    ],
+    [
+      ">Get in touch ›</a>",
+      ">تماس با من ›</a>"
+    ],
+    [
+      ">Get in touch</a>",
+      ">تماس با من</a>"
+    ],
+    [
+      "aria-label=\"Sebastien Rousseau home\"",
+      "aria-label=\"خانهٔ Sebastien Rousseau\""
+    ],
+    [
+      "<li><a href=\"?/about/index\\.html\"?>About</a></li>",
+      "<li><a href=\"/fa/about/index.html\">درباره</a></li>"
+    ],
+    [
+      "<li><a href=\"?/papers/index\\.html\"?>Papers</a></li>",
+      "<li><a href=\"/fa/papers/index.html\">انتشارات</a></li>"
+    ],
+    [
+      "<li><a href=\"?/topics/index\\.html\"?>Topics</a></li>",
+      "<li><a href=\"/fa/topics/index.html\">موضوع‌ها</a></li>"
+    ],
+    [
+      "<li><a href=\"?/projects/index\\.html\"?>Projects</a></li>",
+      "<li><a href=\"/fa/projects/index.html\">پروژه‌ها</a></li>"
+    ],
+    [
+      "<li><a href=\"?/articles/index\\.html\"?>Articles</a></li>",
+      "<li><a href=\"/fa/articles/index.html\">مقاله‌ها</a></li>"
+    ],
+    [
+      "<li><a href=\"?/contact/index\\.html\"?>Contact</a></li>",
+      "<li><a href=\"/fa/contact/index.html\">تماس</a></li>"
+    ],
+    [
+      "(<a\\b[^>]*?\\bclass=\"?ap-brand\"?[^>]*?\\bhref=)\"?/index\\.html\"?",
+      "\\g<1>\"/fa/index.html\""
+    ],
+    [
+      "<li><a href=\"?/playlists/index\\.html\"?>Playlists</a></li>",
+      "<li><a href=\"/fa/playlists/index.html\">فهرست‌های پخش</a></li>"
+    ],
+    [
+      "aria-label=\"Back to top\"",
+      "aria-label=\"بازگشت به بالا\""
+    ],
+    [
+      "<h2 class=\"?ap-foot-title\"?>Writing</h2>",
+      "<h2 class=\"ap-foot-title\">نوشتار</h2>"
+    ],
+    [
+      "<h2 class=\"?ap-foot-title\"?>Work</h2>",
+      "<h2 class=\"ap-foot-title\">فعالیت</h2>"
+    ],
+    [
+      "<h2 class=\"?ap-foot-title\"?>Reach</h2>",
+      "<h2 class=\"ap-foot-title\">ارتباط</h2>"
+    ],
+    [
+      "<a href=\"?/about/index\\.html\"?>About</a>",
+      "<a href=\"/fa/about/index.html\">درباره</a>"
+    ],
+    [
+      "<a href=\"?/made-with-static-site-generator/index\\.html\"?>Made with Static Site Generator</a>",
+      "<a href=\"/fa/made-with-static-site-generator/index.html\">ساخته‌شده با Static Site Generator</a>"
+    ],
+    [
+      "<a href=\"?/papers/index\\.html\"?>Papers</a>",
+      "<a href=\"/fa/papers/index.html\">انتشارات</a>"
+    ],
+    [
+      "<a href=\"?/tags/index\\.html\"?>Tags</a>",
+      "<a href=\"/fa/tags/index.html\">برچسب‌ها</a>"
+    ],
+    [
+      "<a href=\"?/projects/index\\.html\"?>Projects</a>",
+      "<a href=\"/fa/projects/index.html\">پروژه‌ها</a>"
+    ],
+    [
+      "<a href=\"?/playlists/index\\.html\"?>Playlists</a>",
+      "<a href=\"/fa/playlists/index.html\">فهرست‌های پخش</a>"
+    ],
+    [
+      "<a href=\"?/contact/index\\.html\"?>Contact</a>",
+      "<a href=\"/fa/contact/index.html\">تماس</a>"
+    ],
+    [
+      "<a href=\"?/articles/index\\.html\"?>Articles</a>",
+      "<a href=\"/fa/articles/index.html\">مقاله‌ها</a>"
+    ],
+    [
+      "aria-label=\"Social links\"",
+      "aria-label=\"پیوندهای اجتماعی\""
+    ],
+    [
+      "aria-label=\"Sebastien Rousseau on ",
+      "aria-label=\"Sebastien Rousseau در "
+    ],
+    [
+      "alt=\"Sebastien Rousseau on ",
+      "alt=\"Sebastien Rousseau در "
+    ],
+    [
+      "alt=\"Black and White Portrait of Sebastien Rousseau\"",
+      "alt=\"پرترهٔ سیاه و سفید Sebastien Rousseau\""
+    ],
+    [
+      "© Copyright 2007 - 2026 - Sebastien Rousseau\\. All rights reserved\\.",
+      "© Copyright 2007 - 2026 - Sebastien Rousseau. همهٔ حقوق محفوظ است."
+    ],
+    [
+      "<a href=\"?/accessibility/index\\.html\"?>Accessibility</a>",
+      "<a href=\"/fa/accessibility/index.html\">دسترس‌پذیری</a>"
+    ],
+    [
+      "<a href=\"?/privacy/index\\.html\"?>Privacy</a>",
+      "<a href=\"/fa/privacy/index.html\">حریم خصوصی</a>"
+    ],
+    [
+      "<a href=\"?/terms/index\\.html\"?>Terms</a>",
+      "<a href=\"/fa/terms/index.html\">شرایط</a>"
+    ],
+    [
+      "placeholder=\"Search documentation\\.\\.\\.\"",
+      "placeholder=\"جستجو در مستندات...\""
+    ],
+    [
+      "aria-label=\"Search\"(?!\\s*\\()",
+      "aria-label=\"جستجو\""
+    ],
+    [
+      "<kbd>Esc</kbd>\\s*close",
+      "<kbd>Esc</kbd> بستن"
+    ],
+    [
+      "navigate</span>",
+      "پیمایش</span>"
+    ],
+    [
+      "<kbd>Enter</kbd>\\s*open",
+      "<kbd>Enter</kbd> باز کردن"
+    ],
+    [
+      "<span>Search</span>",
+      "<span>جستجو</span>"
+    ],
+    [
+      "aria-label=\"?Language\"?(?=[\\s>])",
+      "aria-label=\"زبان\""
+    ],
+    [
+      "aria-label=\"EN, Change language\"",
+      "aria-label=\"FA، تغییر زبان\""
+    ],
+    [
+      "title=\"Change language\"",
+      "title=\"تغییر زبان\""
+    ],
+    [
+      "title=\"Coming soon\"",
+      "title=\"به‌زودی\""
+    ],
+    [
+      "<span class=\"?ap-lang-current\"?>EN</span>",
+      "<span class=\"ap-lang-current\">FA</span>"
+    ],
+    [
+      "title=\"Atom Feed\"",
+      "title=\"خوراک Atom\""
+    ],
+    [
+      "title=\"RSS Feed\"",
+      "title=\"خوراک RSS\""
+    ],
+    [
+      "aria-label=\"Article summary\"",
+      "aria-label=\"خلاصهٔ مقاله\""
+    ],
+    [
+      "<strong>Key takeaways</strong>",
+      "<strong>نکات کلیدی</strong>"
+    ],
+    [
+      "<strong>Related reading:</strong>",
+      "<strong>مطالعهٔ مرتبط:</strong>"
+    ],
+    [
+      "<h2 id=\"related-heading\" class=\"related-heading\">Related reading</h2>",
+      "<h2 id=\"related-heading\" class=\"related-heading\">مطالعهٔ مرتبط</h2>"
+    ],
+    [
+      ">Last reviewed <",
+      ">آخرین بازبینی <"
+    ],
+    [
+      "aria-label=\"About the author\"",
+      "aria-label=\"دربارهٔ نویسنده\""
+    ],
+    [
+      ">Full profile</a>",
+      ">نمایهٔ کامل</a>"
+    ],
+    [
+      "alt=\"Portrait of Sebastien Rousseau\"",
+      "alt=\"پرترهٔ Sebastien Rousseau\""
+    ],
+    [
+      "<p class=\"feat-eyebrow\">Get in touch</p>",
+      "<p class=\"feat-eyebrow\">تماس با من</p>"
+    ],
+    [
+      ">Start a conversation</a>",
+      ">آغاز یک گفتگو</a>"
+    ],
+    [
+      "<a href=\"/articles/index\\.html\">Read latest research</a>",
+      "<a href=\"/articles/index.html\">خواندن پژوهش‌های اخیر</a>"
+    ],
+    [
+      "<a href=\"/contact/index\\.html\">Get in touch</a>",
+      "<a href=\"/contact/index.html\">تماس با من</a>"
+    ],
+    [
+      "<a href=\"?/case-studies/index\\.html\"?>Case studies</a>",
+      "<a href=\"/fa/case-studies/index.html\">مطالعات موردی</a>"
+    ],
+    [
+      "<li><a href=\"?/research/index\\.html\"?>Research</a></li>",
+      "<li><a href=\"/fa/research/index.html\">پژوهش</a></li>"
+    ],
+    [
+      "<li><a href=\"?/speaking/index\\.html\"?>Speaking</a></li>",
+      "<li><a href=\"/fa/speaking/index.html\">سخنرانی‌ها</a></li>"
+    ],
+    [
+      "<a href=\"?/suite/index\\.html\"?>Suite</a>",
+      "<a href=\"/fa/suite/index.html\">مجموعه</a>"
+    ],
+    [
+      "<a href=\"?/research/index\\.html\"?>Research</a>",
+      "<a href=\"/fa/research/index.html\">پژوهش</a>"
+    ],
+    [
+      "<li><a href=\"?/iso20022-mcp-docs/index\\.html\"?>Documentation</a></li>",
+      "<li><a href=\"/iso20022-mcp-docs/index.html\">مستندات</a></li>"
+    ],
+    [
+      "<li><a href=\"?/iso20022-mcp-reference/index\\.html\"?>API Reference</a></li>",
+      "<li><a href=\"/iso20022-mcp-reference/index.html\">مرجع API</a></li>"
+    ],
+    [
+      "<li><a href=\"?/iso20022-mcp-recipes/index\\.html\"?>Integration Recipes</a></li>",
+      "<li><a href=\"/iso20022-mcp-recipes/index.html\">دستورالعمل‌های یکپارچه‌سازی</a></li>"
+    ],
+    [
+      "<li><a href=\"?/trust/index\\.html\"?>Trust</a></li>",
+      "<li><a href=\"/trust/index.html\">اعتماد</a></li>"
+    ],
+    [
+      "aria-label=\"Toggle About submenu\"",
+      "aria-label=\"تغییر وضعیت زیرمنوی درباره\""
+    ],
+    [
+      "aria-label=\"Toggle Library submenu\"",
+      "aria-label=\"تغییر وضعیت زیرمنوی کتابخانه\""
+    ],
+    [
+      "aria-label=\"Toggle Research submenu\"",
+      "aria-label=\"تغییر وضعیت زیرمنوی پژوهش\""
+    ],
+    [
+      "aria-label=\"Toggle Suite submenu\"",
+      "aria-label=\"تغییر وضعیت زیرمنوی مجموعه\""
+    ],
+    [
+      "<li><a href=\"?/trust/index\\.html\"?>Trust (?:&amp;|&) Compliance</a></li>",
+      "<li><a href=\"/trust/index.html\">اعتماد و انطباق</a></li>"
+    ],
+    [
+      "<li><a href=\"?/speaking/index\\.html\"?>Public Speaking</a></li>",
+      "<li><a href=\"/fa/speaking/index.html\">سخنرانی عمومی</a></li>"
+    ],
+    [
+      "<a href=\"?/library/index\\.html\"?>Library</a>",
+      "<a href=\"/fa/library/index.html\">کتابخانه</a>"
+    ],
+    [
+      "<li><a href=\"?/topics/index\\.html\"?>Browse by Topic</a></li>",
+      "<li><a href=\"/fa/topics/index.html\">مرور بر اساس موضوع</a></li>"
+    ],
+    [
+      "<li><a href=\"?/projects/index\\.html\"?>Open Source Projects</a></li>",
+      "<li><a href=\"/fa/projects/index.html\">پروژه‌های متن‌باز</a></li>"
+    ],
+    [
+      "<li><a href=\"?/playlists/index\\.html\"?>Playlists</a></li>",
+      "<li><a href=\"/fa/playlists/index.html\">فهرست‌های پخش</a></li>"
+    ],
+    [
+      "<li><a href=\"?/research/index\\.html\"?>Whitepapers (?:&amp;|&) Reports</a></li>",
+      "<li><a href=\"/fa/research/index.html\">وایت‌پیپرها و گزارش‌ها</a></li>"
+    ],
+    [
+      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"/fa/case-studies/index.html\">مطالعات موردی واقعی</a></li>"
+    ],
+    [
+      "aria-label=\"Share on X\"",
+      "aria-label=\"اشتراک‌گذاری در X\""
+    ],
+    [
+      "aria-label=\"Share on LinkedIn\"",
+      "aria-label=\"اشتراک‌گذاری در LinkedIn\""
+    ],
+    [
+      "aria-label=\"Copy link\"",
+      "aria-label=\"کپی پیوند\""
+    ],
+    [
+      "aria-label=\"Share this article\"",
+      "aria-label=\"اشتراک‌گذاری این مقاله\""
+    ],
+    [
+      "(class=\"newsroom-more\"><a [^>]*>)Learn more <span",
+      "\\g<1>بیشتر بدانید <span"
+    ]
+  ]
+}

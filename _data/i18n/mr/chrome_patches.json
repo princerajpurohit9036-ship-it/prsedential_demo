@@ -1,0 +1,392 @@
+{
+  "patches": [
+    [
+      "aria-label=\"Newsletter signup\"",
+      "aria-label=\"वृत्तपत्र नोंदणी\""
+    ],
+    [
+      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: पेमेंट्स, AI आणि पोस्ट-क्वांटम क्रिप्टोवरील संशोधन नोंदी. स्पॅम नाही."
+    ],
+    [
+      "placeholder=\"?you@bank\\.com\"?",
+      "placeholder=\"tumhi@bank.in\""
+    ],
+    [
+      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
+      "value=\"वृत्तपत्र नोंदणी: sebastienrousseau.com\""
+    ],
+    [
+      ">Subscribe</button>",
+      ">नोंदणी करा</button>"
+    ],
+    [
+      ">Skip to main content</a>",
+      ">मुख्य आशयाकडे जा</a>"
+    ],
+    [
+      "aria-label=\"Toggle navigation\"",
+      "aria-label=\"नेव्हिगेशन टॉगल करा\""
+    ],
+    [
+      "title=\"Toggle navigation\"",
+      "title=\"नेव्हिगेशन टॉगल करा\""
+    ],
+    [
+      "aria-label=\"?Primary\"?(?=[\\s>])",
+      "aria-label=\"मुख्य नेव्हिगेशन\""
+    ],
+    [
+      "aria-label=\"Switch to dark theme\"",
+      "aria-label=\"गडद थीम सक्रिय करा\""
+    ],
+    [
+      "aria-label=\"Switch to light theme\"",
+      "aria-label=\"फिकट थीम सक्रिय करा\""
+    ],
+    [
+      "title=\"Switch theme\"",
+      "title=\"थीम बदला\""
+    ],
+    [
+      "aria-label=\"Search \\(Cmd or Ctrl \\+ K\\)\"",
+      "aria-label=\"शोधा (Cmd किंवा Ctrl + K)\""
+    ],
+    [
+      "title=\"Search \\(⌘K\\)\"",
+      "title=\"शोधा (⌘K)\""
+    ],
+    [
+      "aria-label=\"Get in touch\"",
+      "aria-label=\"संपर्क साधा\""
+    ],
+    [
+      ">Get in touch ›</a>",
+      ">संपर्क साधा ›</a>"
+    ],
+    [
+      ">Get in touch</a>",
+      ">संपर्क साधा</a>"
+    ],
+    [
+      "aria-label=\"Sebastien Rousseau home\"",
+      "aria-label=\"Sebastien Rousseau मुख्यपृष्ठ\""
+    ],
+    [
+      "<li><a href=\"?/about/index\\.html\"?>About</a></li>",
+      "<li><a href=\"/mr/about/index.html\">विषयी</a></li>"
+    ],
+    [
+      "<li><a href=\"?/papers/index\\.html\"?>Papers</a></li>",
+      "<li><a href=\"/mr/papers/index.html\">प्रकाशने</a></li>"
+    ],
+    [
+      "<li><a href=\"?/topics/index\\.html\"?>Topics</a></li>",
+      "<li><a href=\"/mr/topics/index.html\">विषय</a></li>"
+    ],
+    [
+      "<li><a href=\"?/projects/index\\.html\"?>Projects</a></li>",
+      "<li><a href=\"/mr/projects/index.html\">प्रकल्प</a></li>"
+    ],
+    [
+      "<li><a href=\"?/articles/index\\.html\"?>Articles</a></li>",
+      "<li><a href=\"/mr/articles/index.html\">लेख</a></li>"
+    ],
+    [
+      "<li><a href=\"?/contact/index\\.html\"?>Contact</a></li>",
+      "<li><a href=\"/mr/contact/index.html\">संपर्क</a></li>"
+    ],
+    [
+      "(<a\\b[^>]*?\\bclass=\"?ap-brand\"?[^>]*?\\bhref=)\"?/index\\.html\"?",
+      "\\g<1>\"/mr/index.html\""
+    ],
+    [
+      "<li><a href=\"?/playlists/index\\.html\"?>Playlists</a></li>",
+      "<li><a href=\"/mr/playlists/index.html\">प्लेलिस्ट्स</a></li>"
+    ],
+    [
+      "aria-label=\"Back to top\"",
+      "aria-label=\"वर परत जा\""
+    ],
+    [
+      "<h2 class=\"?ap-foot-title\"?>Writing</h2>",
+      "<h2 class=\"ap-foot-title\">लेखन</h2>"
+    ],
+    [
+      "<h2 class=\"?ap-foot-title\"?>Work</h2>",
+      "<h2 class=\"ap-foot-title\">कार्य</h2>"
+    ],
+    [
+      "<h2 class=\"?ap-foot-title\"?>Reach</h2>",
+      "<h2 class=\"ap-foot-title\">पोहोच</h2>"
+    ],
+    [
+      "<a href=\"?/about/index\\.html\"?>About</a>",
+      "<a href=\"/mr/about/index.html\">विषयी</a>"
+    ],
+    [
+      "<a href=\"?/made-with-static-site-generator/index\\.html\"?>Made with Static Site Generator</a>",
+      "<a href=\"/mr/made-with-static-site-generator/index.html\">Static Site Generator ने बनवलेले</a>"
+    ],
+    [
+      "<a href=\"?/papers/index\\.html\"?>Papers</a>",
+      "<a href=\"/mr/papers/index.html\">प्रकाशने</a>"
+    ],
+    [
+      "<a href=\"?/tags/index\\.html\"?>Tags</a>",
+      "<a href=\"/mr/tags/index.html\">टॅग्ज</a>"
+    ],
+    [
+      "<a href=\"?/projects/index\\.html\"?>Projects</a>",
+      "<a href=\"/mr/projects/index.html\">प्रकल्प</a>"
+    ],
+    [
+      "<a href=\"?/playlists/index\\.html\"?>Playlists</a>",
+      "<a href=\"/mr/playlists/index.html\">प्लेलिस्ट्स</a>"
+    ],
+    [
+      "<a href=\"?/contact/index\\.html\"?>Contact</a>",
+      "<a href=\"/mr/contact/index.html\">संपर्क</a>"
+    ],
+    [
+      "<a href=\"?/articles/index\\.html\"?>Articles</a>",
+      "<a href=\"/mr/articles/index.html\">लेख</a>"
+    ],
+    [
+      "aria-label=\"Social links\"",
+      "aria-label=\"सामाजिक दुवे\""
+    ],
+    [
+      "aria-label=\"Sebastien Rousseau on ",
+      "aria-label=\"Sebastien Rousseau वर "
+    ],
+    [
+      "alt=\"Sebastien Rousseau on ",
+      "alt=\"Sebastien Rousseau वर "
+    ],
+    [
+      "alt=\"Black and White Portrait of Sebastien Rousseau\"",
+      "alt=\"Sebastien Rousseau यांचे कृष्णधवल पोर्ट्रेट\""
+    ],
+    [
+      "© Copyright 2007 - 2026 - Sebastien Rousseau\\. All rights reserved\\.",
+      "© Copyright 2007 - 2026 - Sebastien Rousseau. सर्व हक्क राखीव."
+    ],
+    [
+      "<a href=\"?/accessibility/index\\.html\"?>Accessibility</a>",
+      "<a href=\"/mr/accessibility/index.html\">प्रवेशयोग्यता</a>"
+    ],
+    [
+      "<a href=\"?/privacy/index\\.html\"?>Privacy</a>",
+      "<a href=\"/mr/privacy/index.html\">गोपनीयता</a>"
+    ],
+    [
+      "<a href=\"?/terms/index\\.html\"?>Terms</a>",
+      "<a href=\"/mr/terms/index.html\">अटी</a>"
+    ],
+    [
+      "placeholder=\"Search documentation\\.\\.\\.\"",
+      "placeholder=\"दस्तऐवजीकरणात शोधा...\""
+    ],
+    [
+      "aria-label=\"Search\"(?!\\s*\\()",
+      "aria-label=\"शोधा\""
+    ],
+    [
+      "<kbd>Esc</kbd>\\s*close",
+      "<kbd>Esc</kbd> बंद करा"
+    ],
+    [
+      "navigate</span>",
+      "नेव्हिगेट करा</span>"
+    ],
+    [
+      "<kbd>Enter</kbd>\\s*open",
+      "<kbd>Enter</kbd> उघडा"
+    ],
+    [
+      "<span>Search</span>",
+      "<span>शोधा</span>"
+    ],
+    [
+      "aria-label=\"?Language\"?(?=[\\s>])",
+      "aria-label=\"भाषा\""
+    ],
+    [
+      "aria-label=\"EN, Change language\"",
+      "aria-label=\"MR, भाषा बदला\""
+    ],
+    [
+      "title=\"Change language\"",
+      "title=\"भाषा बदला\""
+    ],
+    [
+      "title=\"Coming soon\"",
+      "title=\"लवकरच येत आहे\""
+    ],
+    [
+      "<span class=\"?ap-lang-current\"?>EN</span>",
+      "<span class=\"ap-lang-current\">MR</span>"
+    ],
+    [
+      "title=\"Atom Feed\"",
+      "title=\"Atom फीड\""
+    ],
+    [
+      "title=\"RSS Feed\"",
+      "title=\"RSS फीड\""
+    ],
+    [
+      "aria-label=\"Article summary\"",
+      "aria-label=\"लेख सारांश\""
+    ],
+    [
+      "<strong>Key takeaways</strong>",
+      "<strong>मुख्य मुद्दे</strong>"
+    ],
+    [
+      "<strong>Related reading:</strong>",
+      "<strong>संबंधित वाचन:</strong>"
+    ],
+    [
+      "<h2 id=\"related-heading\" class=\"related-heading\">Related reading</h2>",
+      "<h2 id=\"related-heading\" class=\"related-heading\">संबंधित वाचन</h2>"
+    ],
+    [
+      ">Last reviewed <",
+      ">शेवटचे पुनरावलोकन <"
+    ],
+    [
+      "aria-label=\"About the author\"",
+      "aria-label=\"लेखकाविषयी\""
+    ],
+    [
+      ">Full profile</a>",
+      ">संपूर्ण प्रोफाइल</a>"
+    ],
+    [
+      "alt=\"Portrait of Sebastien Rousseau\"",
+      "alt=\"Sebastien Rousseau यांचे पोर्ट्रेट\""
+    ],
+    [
+      "<p class=\"feat-eyebrow\">Get in touch</p>",
+      "<p class=\"feat-eyebrow\">संपर्क साधा</p>"
+    ],
+    [
+      ">Start a conversation</a>",
+      ">संभाषण सुरू करा</a>"
+    ],
+    [
+      "<a href=\"/articles/index\\.html\">Read latest research</a>",
+      "<a href=\"/articles/index.html\">अलीकडील संशोधन वाचा</a>"
+    ],
+    [
+      "<a href=\"/contact/index\\.html\">Get in touch</a>",
+      "<a href=\"/contact/index.html\">संपर्क साधा</a>"
+    ],
+    [
+      "<a href=\"?/case-studies/index\\.html\"?>Case studies</a>",
+      "<a href=\"/mr/case-studies/index.html\">केस स्टडीज</a>"
+    ],
+    [
+      "<li><a href=\"?/research/index\\.html\"?>Research</a></li>",
+      "<li><a href=\"/mr/research/index.html\">संशोधन</a></li>"
+    ],
+    [
+      "<li><a href=\"?/speaking/index\\.html\"?>Speaking</a></li>",
+      "<li><a href=\"/mr/speaking/index.html\">व्याख्याने</a></li>"
+    ],
+    [
+      "<a href=\"?/suite/index\\.html\"?>Suite</a>",
+      "<a href=\"/mr/suite/index.html\">सूट</a>"
+    ],
+    [
+      "<a href=\"?/research/index\\.html\"?>Research</a>",
+      "<a href=\"/mr/research/index.html\">संशोधन</a>"
+    ],
+    [
+      "<li><a href=\"?/iso20022-mcp-docs/index\\.html\"?>Documentation</a></li>",
+      "<li><a href=\"/iso20022-mcp-docs/index.html\">दस्तऐवज</a></li>"
+    ],
+    [
+      "<li><a href=\"?/iso20022-mcp-reference/index\\.html\"?>API Reference</a></li>",
+      "<li><a href=\"/iso20022-mcp-reference/index.html\">API संदर्भ</a></li>"
+    ],
+    [
+      "<li><a href=\"?/iso20022-mcp-recipes/index\\.html\"?>Integration Recipes</a></li>",
+      "<li><a href=\"/iso20022-mcp-recipes/index.html\">एकत्रीकरण कृती</a></li>"
+    ],
+    [
+      "<li><a href=\"?/trust/index\\.html\"?>Trust</a></li>",
+      "<li><a href=\"/trust/index.html\">विश्वास</a></li>"
+    ],
+    [
+      "aria-label=\"Toggle About submenu\"",
+      "aria-label=\"विषयी उपमेनू टॉगल करा\""
+    ],
+    [
+      "aria-label=\"Toggle Library submenu\"",
+      "aria-label=\"लायब्ररी उपमेनू टॉगल करा\""
+    ],
+    [
+      "aria-label=\"Toggle Research submenu\"",
+      "aria-label=\"संशोधन उपमेनू टॉगल करा\""
+    ],
+    [
+      "aria-label=\"Toggle Suite submenu\"",
+      "aria-label=\"सूट उपमेनू टॉगल करा\""
+    ],
+    [
+      "<li><a href=\"?/trust/index\\.html\"?>Trust (?:&amp;|&) Compliance</a></li>",
+      "<li><a href=\"/trust/index.html\">विश्वास आणि अनुपालन</a></li>"
+    ],
+    [
+      "<li><a href=\"?/speaking/index\\.html\"?>Public Speaking</a></li>",
+      "<li><a href=\"/mr/speaking/index.html\">सार्वजनिक व्याख्याने</a></li>"
+    ],
+    [
+      "<a href=\"?/library/index\\.html\"?>Library</a>",
+      "<a href=\"/mr/library/index.html\">लायब्ररी</a>"
+    ],
+    [
+      "<li><a href=\"?/topics/index\\.html\"?>Browse by Topic</a></li>",
+      "<li><a href=\"/mr/topics/index.html\">विषयानुसार ब्राउझ करा</a></li>"
+    ],
+    [
+      "<li><a href=\"?/projects/index\\.html\"?>Open Source Projects</a></li>",
+      "<li><a href=\"/mr/projects/index.html\">ओपन सोर्स प्रकल्प</a></li>"
+    ],
+    [
+      "<li><a href=\"?/playlists/index\\.html\"?>Playlists</a></li>",
+      "<li><a href=\"/mr/playlists/index.html\">प्लेलिस्ट्स</a></li>"
+    ],
+    [
+      "<li><a href=\"?/research/index\\.html\"?>Whitepapers (?:&amp;|&) Reports</a></li>",
+      "<li><a href=\"/mr/research/index.html\">व्हाइटपेपर आणि अहवाल</a></li>"
+    ],
+    [
+      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"/mr/case-studies/index.html\">वास्तविक केस स्टडीज</a></li>"
+    ],
+    [
+      "aria-label=\"Share on X\"",
+      "aria-label=\"X वर सामायिक करा\""
+    ],
+    [
+      "aria-label=\"Share on LinkedIn\"",
+      "aria-label=\"LinkedIn वर सामायिक करा\""
+    ],
+    [
+      "aria-label=\"Copy link\"",
+      "aria-label=\"दुवा कॉपी करा\""
+    ],
+    [
+      "aria-label=\"Share this article\"",
+      "aria-label=\"हा लेख सामायिक करा\""
+    ],
+    [
+      "(class=\"newsroom-more\"><a [^>]*>)Learn more <span",
+      "\\g<1>अधिक जाणून घ्या <span"
+    ]
+  ]
+}

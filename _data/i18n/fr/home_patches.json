@@ -1,0 +1,361 @@
+{
+  "_comment": "FR home-page chrome patches — extracted from build_translations.py for symmetry with _data/i18n/de/home_patches.json. Pairs of [regex, replacement] applied to the EN homepage shell.",
+  "patches": [
+    [
+      ">Authored &amp; maintained<",
+      ">Écrits et maintenus<"
+    ],
+    [
+      ">Career<",
+      ">Carrière<"
+    ],
+    [
+      ">Securing the future of banking<br\\s*/?>with agentic AI<br\\s*/?>and post-quantum cryptography\\.</h1>",
+      ">Sécuriser l'avenir de la banque<br />avec l'IA agentique<br />et la cryptographie post-quantique.</h1>"
+    ],
+    [
+      ">Built for the edge\\. Architected for uncompromising resilience\\. Powering the next generation of global payments\\.</p>",
+      ">Conçu pour l'edge. Architecturé pour une résilience sans compromis. Au cœur de la prochaine génération de paiements mondiaux.</p>"
+    ],
+    [
+      ">Where I've worked\\.<",
+      ">Où j'ai exercé.<"
+    ],
+    [
+      ">(?:Open source for the future of finance|Open-source foundations for wholesale finance)\\.<",
+      ">Open source pour l'avenir de la finance.<"
+    ],
+    [
+      ">A portfolio of Python, Rust and JavaScript libraries I created and maintain\\. Open source, free to use, and applied to wholesale payments, cross-border settlement, financial data and quantum-resistant cryptography\\.<",
+      ">Un portfolio de bibliothèques Python, Rust et JavaScript que j'écris et maintiens. Open source, libres d'usage, appliquées aux paiements wholesale, au règlement transfrontalier, aux données financières et à la cryptographie résistante au quantique.<"
+    ],
+    [
+      ">Browse all projects<",
+      ">Parcourir tous les projets<"
+    ],
+    [
+      ">See the post-quantum primitives <span",
+      ">Voir les primitives post-quantiques <span"
+    ],
+    [
+      ">View the tooling <span",
+      ">Voir les outils <span"
+    ],
+    [
+      ">What I build</p>",
+      ">Ce que je construis</p>"
+    ],
+    [
+      "<h3>Payments</h3>",
+      "<h3>Paiements</h3>"
+    ],
+    [
+      "<p>ISO 20022, end to end: pain\\.001, pacs\\.008, camt\\.053, and acmt\\.001\\. Adopt one library at a time\\.</p>",
+      "<p>ISO 20022 de bout en bout : pain.001, pacs.008, camt.053 et acmt.001. Adoptez une bibliothèque à la fois.</p>"
+    ],
+    [
+      "<h3>Security</h3>",
+      "<h3>Sécurité</h3>"
+    ],
+    [
+      "<p>Post-quantum primitives: ML-KEM \\(CRYSTALS-Kyber, NIST FIPS 203\\) and hashing, ready to pilot today\\.</p>",
+      "<p>Primitives post-quantiques : ML-KEM (CRYSTALS-Kyber, NIST FIPS 203) et hachage, prêts à être pilotés dès aujourd'hui.</p>"
+    ],
+    [
+      "<h3>Tooling</h3>",
+      "<h3>Outillage</h3>"
+    ],
+    [
+      "<p>Audited Rust libraries and a code security scanner, signed and shipped with a software bill of materials\\.</p>",
+      "<p>Bibliothèques Rust auditées et scanner de sécurité de code, signés et livrés avec une nomenclature logicielle (SBOM).</p>"
+    ],
+    [
+      ">All-time downloads</span>",
+      ">Téléchargements cumulés</span>"
+    ],
+    [
+      ">Downloads, last 30 days</span>",
+      ">Téléchargements (30 derniers jours)</span>"
+    ],
+    [
+      ">GitHub stars</span>",
+      ">Étoiles GitHub</span>"
+    ],
+    [
+      ">Packages published</span>",
+      ">Paquets publiés</span>"
+    ],
+    [
+      "Quantum computing threatens the cryptographic foundations of financial services\\.\\s*Payments, from real-time to cross-border settlement, rely on protections that quantum computing will eventually render obsolete\\.",
+      "L'informatique quantique menace les fondations cryptographiques des services financiers. Les paiements — du temps réel au règlement transfrontalier — reposent sur des protections que le quantique finira par rendre obsolètes."
+    ],
+    [
+      ">Quantum-Safe Payments white paper · September 2025 · Read the paper<",
+      ">Livre blanc Quantum-Safe Payments · Septembre 2025 · Lire le livre blanc<"
+    ],
+    [
+      ">Read the paper<",
+      ">Lire le livre blanc<"
+    ],
+    [
+      ">Nearly two decades of in-house payments and digital product leadership at HSBC, PayPal, Barclays, Shazam, AKQA, and Virgin Group\\.</p>",
+      ">Près de deux décennies de direction produit interne en paiements et numérique chez HSBC, PayPal, Barclays, Shazam, AKQA et Virgin Group.</p>"
+    ],
+    [
+      ">Quantum-Safe Payments\\.<",
+      ">Paiements résistants au quantique.<"
+    ],
+    [
+      ">Industry white paper for the Emerging Payments Association Asia\\.\\s*The structural threat quantum computing poses to payment infrastructure, and the case for coordinated action now\\.<",
+      ">Livre blanc industriel pour l'Emerging Payments Association Asia. La menace structurelle que l'informatique quantique fait peser sur l'infrastructure de paiement, et la nécessité d'une action coordonnée dès maintenant.<"
+    ],
+    [
+      ">Why the payments industry must act now\\.<",
+      ">Pourquoi le secteur des paiements doit agir maintenant.<"
+    ],
+    [
+      ">Regulators are treating harvest-now-decrypt-later as a credible present risk\\. This paper(?:, produced for the Emerging Payments Association Asia, sets out| outlines) the structural threat and the(?: urgent)? case for coordinated action across wholesale payment rails\\.</p>",
+      ">Les régulateurs traitent désormais « récolter maintenant, déchiffrer plus tard » comme un risque présent crédible. Ce livre blanc, produit pour l'Emerging Payments Association Asia, expose la menace structurelle et la nécessité d'une action coordonnée sur les rails de paiement wholesale.</p>"
+    ],
+    [
+      ">Latest<",
+      ">Récent<"
+    ],
+    [
+      ">From the desk\\.<",
+      ">Depuis le bureau.<"
+    ],
+    [
+      ">Recent research and writing on quantum-safe cryptography, ISO 20022 migration and the future of wholesale payments\\.<",
+      ">Recherches et écrits récents sur la cryptographie résistante au quantique, la migration ISO 20022 et l'avenir des paiements wholesale.<"
+    ],
+    [
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>Les stablecoins ne peuvent pas verser de rendement sous le GENIUS Act. Les dépôts BRSRV et BSTBL de BlackRock dévoilent le contournement : un fonds monétaire tokenisé qui roule en parallèle d'un stablecoin régulé pour livrer du rendement via un rail conforme adjacent.</p>"
+    ],
+    [
+      "<p class=newsroom-excerpt>Quantum risk has moved from research curiosity to active regulatory mandate\\. With the G7 roadmap published in January 2026 and BIS Project Leap proving feasibility in live payment systems, the board-level question is no longer whether to migrate\\.</p>",
+      "<p class=newsroom-excerpt>Le risque quantique est passé de curiosité de recherche à mandat réglementaire actif. Avec la roadmap G7 publiée en janvier 2026 et BIS Project Leap démontrant la faisabilité sur des systèmes de paiement en production, la question au niveau du conseil n'est plus de savoir s'il faut migrer.</p>"
+    ],
+    [
+      "<p class=newsroom-excerpt>From November 2026, SWIFT CBPR\\+ rejects unstructured postal addresses in cross-border payment messages\\. Six months out, 65% of pacs\\.008 messages still ship non-compliant addresses and 44% of banks remain behind on the remediation programme\\.</p>",
+      "<p class=newsroom-excerpt>À partir de novembre 2026, SWIFT CBPR+ rejette les adresses postales non structurées dans les messages de paiement transfrontaliers. À six mois, 65 % des messages pacs.008 livrent encore des adresses non conformes et 44 % des banques sont en retard sur le programme de remédiation.</p>"
+    ],
+    [
+      ">See all articles\\b",
+      ">Voir tous les articles"
+    ],
+    [
+      "<p class=feat-eyebrow>Get in touch</p>",
+      "<p class=feat-eyebrow>Me contacter</p>"
+    ],
+    [
+      ">Unlocking the Future of Banking and Financial Services\\.<br>Discover the latest news from</h2>",
+      ">Libérer l'avenir de la banque et des services financiers.<br>Découvrez les dernières analyses</h2>"
+    ],
+    [
+      "<p class=\"?feat-sub center\"?>(?:Whether it\\'s wholesale payments strategy, ISO 20022 migration, or quantum-safe cryptography for financial services\\. Happy to talk\\.|Architecture reviews, migration roadmaps, and board briefings on ISO 20022 and post-quantum security\\. Reply within two working days\\.)</p>",
+      "<p class=\"feat-sub center\">Revues d'architecture, feuilles de route de migration et briefings de direction sur l'ISO 20022 et la sécurité post-quantique. Réponse sous deux jours ouvrés.</p>"
+    ],
+    [
+      ">Start a conversation</a>",
+      ">Démarrer une conversation</a>"
+    ],
+    [
+      "<a class=pill href=\"?/articles/index\\.html\"?>Read latest research</a>",
+      "<a class=pill href=\"/fr/articles/index.html\">Lire les recherches récentes</a>"
+    ],
+    [
+      "<a class=\"pill(?: ghost)?\" href=\"?/contact/index\\.html\"?>Get in touch</a>",
+      "<a class=\"pill ghost\" href=\"/fr/contact/index.html\">Me contacter</a>"
+    ],
+    [
+      "href=\"?/papers/index\\.html\"?>Read the paper</a>",
+      "href=\"/fr/publications/index.html\">Lire le livre blanc</a>"
+    ],
+    [
+      "href=\"?/2026-05-15[^\"]*\"?>Read the article</a>",
+      "href=\"/fr/2026-05-15-rendement-cache-decryptage-depots-blackrock-brsrv-bstbl-genius-act/index.html\">Lire l'article</a>"
+    ],
+    [
+      "<h2 class=ap-foot-title>Writing</h2>",
+      "<h2 class=ap-foot-title>Écrits</h2>"
+    ],
+    [
+      "<h2 class=ap-foot-title>Work</h2>",
+      "<h2 class=ap-foot-title>Activité</h2>"
+    ],
+    [
+      "<h2 class=ap-foot-title>Reach</h2>",
+      "<h2 class=ap-foot-title>Réseaux</h2>"
+    ],
+    [
+      "<a href=/about/index\\.html>About</a>",
+      "<a href=/fr/a-propos/index.html>À propos</a>"
+    ],
+    [
+      "<a href=/papers/index\\.html>Papers</a>",
+      "<a href=/fr/publications/index.html>Publications</a>"
+    ],
+    [
+      "<a href=/projects/index\\.html>Projects</a>",
+      "<a href=/fr/projets/index.html>Projets</a>"
+    ],
+    [
+      "<a href=/playlists/index\\.html>Playlists</a>",
+      "<a href=/fr/playlists/index.html>Playlists</a>"
+    ],
+    [
+      "<a href=/contact/index\\.html>Contact</a>",
+      "<a href=/fr/contact/index.html>Contact</a>"
+    ],
+    [
+      "<a href=/tags/index\\.html>Tags</a>",
+      "<a href=/fr/etiquettes/index.html>Étiquettes</a>"
+    ],
+    [
+      "<a href=/articles/index\\.html>Articles</a>",
+      "<a href=/fr/articles/index.html>Articles</a>"
+    ],
+    [
+      "<a href=/made-with-static-site-generator/index\\.html>Made with Static Site Generator</a>",
+      "<a href=/fr/concu-avec-static-site-generator/index.html>Conçu avec Static Site Generator</a>"
+    ],
+    [
+      "<a href=/accessibility/index\\.html>Accessibility</a>",
+      "<a href=/fr/accessibilite/index.html>Accessibilité</a>"
+    ],
+    [
+      "<a href=/privacy/index\\.html>Privacy</a>",
+      "<a href=/fr/confidentialite/index.html>Confidentialité</a>"
+    ],
+    [
+      "<a href=/terms/index\\.html>Terms</a>",
+      "<a href=/fr/conditions/index.html>Conditions</a>"
+    ],
+    [
+      "Most downloads come from transitive dependencies in CI/CD pipelines and production services across PyPI, crates\\.io, and npm &middot; <span class=\"?proof-updated\"?>Updated <time datetime=\"?2026-10-15\"?>15 Oct 2026</time>\\.</span>",
+      "La plupart des téléchargements proviennent de dépendances transitives dans les pipelines CI/CD et services de production sur PyPI, crates.io et npm &middot; <span class=\"proof-updated\">Mis à jour le <time datetime=\"2026-10-15\">15 oct. 2026</time>.</span>"
+    ],
+    [
+      "(HSBC|PayPal|Barclays|Shazam|AKQA|Virgin) logo",
+      "Logo \\1"
+    ],
+    [
+      ">EPAA White Paper \\(Sep 2025, PDF\\)</a>",
+      ">Livre blanc EPAA (sept. 2025, PDF)</a>"
+    ],
+    [
+      ">SWIFT CBPR\\+ / ISO 20022</a>",
+      ">SWIFT CBPR+ / ISO 20022</a>"
+    ],
+    [
+      ">Sigstore &amp; CycloneDX SBOM</a>",
+      ">SBOM Sigstore &amp; CycloneDX</a>"
+    ],
+    [
+      ">Newsletter · Banking On Quantum</p>",
+      ">Newsletter · Banking On Quantum</p>"
+    ],
+    [
+      ">Monthly briefings for senior banking architects\\.</h2>",
+      ">Briefings mensuels pour architectes bancaires seniors.</h2>"
+    ],
+    [
+      ">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails\\. No spam, unsubscribe in one click\\.</p>",
+      ">Notes de recherche sur l'IA appliquée, la migration ISO 20022 et la cryptographie post-quantique sur les rails de paiement wholesale. Sans spam, désinscription en un clic.</p>"
+    ],
+    [
+      ">Browse the changelog <span",
+      ">Parcourir le journal des modifications <span"
+    ],
+    [
+      ">Read more<",
+      ">Lire la suite<"
+    ],
+    [
+      ">Read the article<",
+      "<>Lire l'article<"
+    ],
+    [
+      ">Read latest research<",
+      ">Lire les recherches récentes<"
+    ],
+    [
+      ">Read full article<",
+      "<>Lire l'article complet<"
+    ],
+    [
+      ">Get in touch ›</a>",
+      ">Me contacter ›</a>"
+    ],
+    [
+      ">Payments · Stablecoins<",
+      ">Paiements · Stablecoins<"
+    ],
+    [
+      ">Payments · ISO 20022<",
+      ">Paiements · ISO 20022<"
+    ],
+    [
+      ">Quantum<",
+      ">Quantique<"
+    ],
+    [
+      ">Quantum · Banking<",
+      ">Quantique · Banque<"
+    ],
+    [
+      ">Quantum · Cryptography<",
+      ">Quantique · Cryptographie<"
+    ],
+    [
+      ">Read the white paper(?: \\(PDF\\))?</a>",
+      ">Lire le livre blanc (PDF)</a>"
+    ],
+    [
+      ">Tailor the page order and highlights for your role\\.</p>",
+      ">Adaptez l'ordre de la page et les points clés à votre rôle.</p>"
+    ],
+    [
+      "data-summary-default=\"Tailor the page order and highlights for your role\\.\"",
+      "data-summary-default=\"Adaptez l'ordre de la page et les points clés à votre rôle.\""
+    ],
+    [
+      "data-summary-boards=\"Prioritising board-level proof, fiduciary risk, and post-quantum governance\\.\"",
+      "data-summary-boards=\"Priorité aux preuves pour le conseil, au risque fiduciaire et à la gouvernance post-quantique.\""
+    ],
+    [
+      "data-summary-engineers=\"Prioritising open-source Rust and Python libraries, ISO 20022 schemas, and FIPS 203 ML-KEM\\.\"",
+      "data-summary-engineers=\"Priorité aux bibliothèques open source Rust et Python, aux schémas ISO 20022 et à FIPS 203 ML-KEM.\""
+    ],
+    [
+      "data-summary-regulators=\"Prioritising the EPAA quantum-safe payments paper, DORA, CRA, and supervisory compliance\\.\"",
+      "data-summary-regulators=\"Priorité au livre blanc EPAA sur les paiements post-quantiques, à DORA, au CRA et à la conformité prudentielle.\""
+    ],
+    [
+      "alt=\"Isometric render of an illuminated processor, representing the cryptographic foundations of payments\\.\"",
+      "alt=\"Rendu isométrique d'un processeur illuminé, représentant les fondations cryptographiques des paiements.\""
+    ],
+    [
+      ">Open-source payments, post-quantum security, and applied AI for financial services\\.</p>",
+      ">Paiements open source, sécurité post-quantique et IA appliquée pour les services financiers.</p>"
+    ],
+    [
+      "<p class=\"feat-eyebrow\">Proof</p>",
+      "<p class=\"feat-eyebrow\">Preuves</p>"
+    ],
+    [
+      ">By the numbers\\.</h2>",
+      ">En chiffres.</h2>"
+    ],
+    [
+      ">(?:Open source for the future of banking and finance\\.|Planning an ISO 20022 or post-quantum migration\\?)</h2>",
+      ">Vous préparez une migration ISO 20022 ou post-quantique ?</h2>"
+    ],
+    [
+      ">Explore the ISO 20022 libraries <span",
+      ">Explorer les bibliothèques ISO 20022 <span"
+    ]
+  ]
+}
